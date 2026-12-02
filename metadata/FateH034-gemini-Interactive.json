@@ -1,0 +1,662 @@
+{
+  "case_id": "FateH034-gemini-Interactive",
+  "benchmark": "FATE-H",
+  "problem": "Problem_34",
+  "provider": "gemini",
+  "workflow": "LeanNav Interactive · trained",
+  "declaration": "LeanNavCases.FateH034.Gemini.Interactive.not_irreducible_iff_finrank_lt",
+  "module": "LeanNavCases.FateH034.Gemini.Interactive",
+  "source_file": "LeanNavCases/FateH034/Gemini/Interactive.lean",
+  "accepted_body_sha256": "e6deb9fd0ee36becfca2150bbfe0dd0356366975ed87fac6bb5c98140bd19575",
+  "trace_sha256": "1d566d9faac798dc35691313cbd8491ac188ccea68babe75051039d4465f6b26",
+  "attempts": [
+    {
+      "attempt": 0,
+      "accepted": false,
+      "file": "history/FateH034-gemini-Interactive/attempt-0.txt"
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "file": "LeanNavCases/FateH034/Gemini/Interactive.lean"
+    }
+  ],
+  "search_rounds": [
+    {
+      "before_attempt": 1,
+      "trace_sequence": 21,
+      "queries": [
+        {
+          "query_id": "Q1",
+          "query": "Monic polynomial X ^ n - C a",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Polynomial.monic_X_pow_sub_C"
+            },
+            {
+              "rank": 2,
+              "declaration": "Polynomial.monic_X_pow_sub"
+            },
+            {
+              "rank": 3,
+              "declaration": "Polynomial.monic_X_pow_add_C"
+            },
+            {
+              "rank": 4,
+              "declaration": "Polynomial.monic_X_sub_C"
+            },
+            {
+              "rank": 5,
+              "declaration": "Polynomial.Monic"
+            },
+            {
+              "rank": 6,
+              "declaration": "Polynomial.X_pow_sub_C_ne_zero"
+            },
+            {
+              "rank": 7,
+              "declaration": "Polynomial.monic_multisetProd_X_sub_C"
+            },
+            {
+              "rank": 8,
+              "declaration": "Polynomial.isMonicOfDegree_X_sub_one"
+            },
+            {
+              "rank": 9,
+              "declaration": "Polynomial.monic_finprod_X_sub_C"
+            },
+            {
+              "rank": 10,
+              "declaration": "Polynomial.Monic.def"
+            }
+          ]
+        },
+        {
+          "query_id": "Q2",
+          "query": "irreducible implies not isUnit",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Irreducible.not_isUnit"
+            },
+            {
+              "rank": 2,
+              "declaration": "Irreducible.not_dvd_isUnit"
+            },
+            {
+              "rank": 3,
+              "declaration": "irreducible_iff"
+            },
+            {
+              "rank": 4,
+              "declaration": "not_irreducible_one"
+            },
+            {
+              "rank": 5,
+              "declaration": "Irreducible.not_dvd_unit"
+            },
+            {
+              "rank": 6,
+              "declaration": "AddIrreducible.not_isAddUnit"
+            },
+            {
+              "rank": 7,
+              "declaration": "Irreducible.ne_one"
+            },
+            {
+              "rank": 8,
+              "declaration": "Irreducible"
+            },
+            {
+              "rank": 9,
+              "declaration": "Irreducible.recOn"
+            },
+            {
+              "rank": 10,
+              "declaration": "Irreducible.isUnit_iff_not_associated_of_dvd"
+            }
+          ]
+        },
+        {
+          "query_id": "Q3",
+          "query": "degree of polynomial X ^ n - C a",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Polynomial.natDegree_X_pow_sub_C"
+            },
+            {
+              "rank": 2,
+              "declaration": "Polynomial.degree_X_pow_sub_C"
+            },
+            {
+              "rank": 3,
+              "declaration": "Polynomial.degree_X_pow"
+            },
+            {
+              "rank": 4,
+              "declaration": "Polynomial.natDegree_C_mul_X_pow"
+            },
+            {
+              "rank": 5,
+              "declaration": "Polynomial.degree_X_sub_C"
+            },
+            {
+              "rank": 6,
+              "declaration": "Polynomial.degree_X_pow_add_C"
+            },
+            {
+              "rank": 7,
+              "declaration": "Polynomial.degree_monomial"
+            },
+            {
+              "rank": 8,
+              "declaration": "Polynomial.degree_C_mul_X_pow"
+            },
+            {
+              "rank": 9,
+              "declaration": "Polynomial.natDegree_X_sub_C"
+            },
+            {
+              "rank": 10,
+              "declaration": "Polynomial.degree_C_mul_X_pow_le"
+            }
+          ]
+        },
+        {
+          "query_id": "Q4",
+          "query": "natDegree of a product of polynomials",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Polynomial.natDegree_mul"
+            },
+            {
+              "rank": 2,
+              "declaration": "Polynomial.Monic.natDegree_mul"
+            },
+            {
+              "rank": 3,
+              "declaration": "Polynomial.natDegree_mul'"
+            },
+            {
+              "rank": 4,
+              "declaration": "Polynomial.Monic.natDegree_mul'"
+            },
+            {
+              "rank": 5,
+              "declaration": "Polynomial.natDegree_prod"
+            },
+            {
+              "rank": 6,
+              "declaration": "Polynomial.degree_mul"
+            },
+            {
+              "rank": 7,
+              "declaration": "Polynomial.natDegree_mul_le"
+            },
+            {
+              "rank": 8,
+              "declaration": "Polynomial.natDegree_multiset_prod_of_monic"
+            },
+            {
+              "rank": 9,
+              "declaration": "Polynomial.degree_mul'"
+            },
+            {
+              "rank": 10,
+              "declaration": "Polynomial.natDegree_mul_le_of_le"
+            }
+          ]
+        },
+        {
+          "query_id": "Q5",
+          "query": "a unit polynomial has natDegree 0",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Polynomial.natDegree_one"
+            },
+            {
+              "rank": 2,
+              "declaration": "Polynomial.natDegree_eq_zero_of_isUnit"
+            },
+            {
+              "rank": 3,
+              "declaration": "Polynomial.natDegree_coe_units"
+            },
+            {
+              "rank": 4,
+              "declaration": "Polynomial.degree_coe_units"
+            },
+            {
+              "rank": 5,
+              "declaration": "Polynomial.degree_one"
+            },
+            {
+              "rank": 6,
+              "declaration": "Polynomial.natDegree"
+            },
+            {
+              "rank": 7,
+              "declaration": "Polynomial.natDegree_eq_zero"
+            },
+            {
+              "rank": 8,
+              "declaration": "Polynomial.natDegree_eq_zero_iff_degree_le_zero"
+            },
+            {
+              "rank": 9,
+              "declaration": "Polynomial.natTrailingDegree_one"
+            },
+            {
+              "rank": 10,
+              "declaration": "Polynomial.natDegree_C"
+            }
+          ]
+        }
+      ],
+      "search_operations": [
+        {
+          "sequence": 17,
+          "decision": 1,
+          "operation": "inspect",
+          "arguments": {
+            "query_id": "Q1",
+            "names": [
+              "Irreducible.not_isUnit",
+              "Polynomial.monic_X_pow_sub_C"
+            ]
+          }
+        },
+        {
+          "sequence": 20,
+          "decision": 2,
+          "operation": "finish",
+          "arguments": {}
+        }
+      ]
+    }
+  ],
+  "graph_discovered_and_used": [],
+  "compiled_proof": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "external_body_constants": [
+      "AddCommGroup.toDivisionAddCommMonoid",
+      "AddCommMonoid.toAddMonoid",
+      "AddGroup.toSubNegMonoid",
+      "AddGroup.toSubtractionMonoid",
+      "AddGroupWithOne.toAddGroup",
+      "AddGroupWithOne.toAddMonoidWithOne",
+      "AddMonoidWithOne.toOne",
+      "AlgEquiv.toLinearEquiv",
+      "AlgHom",
+      "AlgHom.algHomClass",
+      "AlgHom.funLike",
+      "AlgHom.instNonUnitalAlgHomClassOfAlgHomClass",
+      "AlgHomClass.toRingHomClass",
+      "Algebra",
+      "Algebra.id",
+      "Algebra.toModule",
+      "Algebra.toSMul",
+      "And",
+      "And.intro",
+      "Bool",
+      "Bool.true",
+      "BoundedOrder.toOrderTop",
+      "CharZero",
+      "CommRing.toCommSemiring",
+      "CommRing.toNonUnitalCommRing",
+      "CommSemiring.toSemiring",
+      "CompleteLattice.toBoundedOrder",
+      "CompleteLattice.toLattice",
+      "DFunLike.coe",
+      "Decidable.byContradiction",
+      "Decidable.decide",
+      "Distrib.toMul",
+      "DistribMulAction.toMulAction",
+      "DistribMulActionSemiHomClass.toAddMonoidHomClass",
+      "DivisionRing.isSimpleRing",
+      "DivisionRing.toRing",
+      "DivisionSemiring.toSemiring",
+      "Dvd.dvd",
+      "Eq",
+      "Eq.mp",
+      "Eq.mpr",
+      "Eq.ndrec",
+      "Eq.refl",
+      "Eq.symm",
+      "Eq.trans",
+      "EuclideanDomain.toCommRing",
+      "Exists.casesOn",
+      "Exists.intro",
+      "Fact",
+      "Fact.out",
+      "False",
+      "Field",
+      "Field.henselian",
+      "Field.toCommRing",
+      "Field.toDivisionRing",
+      "Field.toEuclideanDomain",
+      "Field.toSemifield",
+      "GT.gt",
+      "HAdd.hAdd",
+      "HMul.hMul",
+      "HPow.hPow",
+      "HSub.hSub",
+      "HenselianLocalRing.toIsLocalRing",
+      "Iff.intro",
+      "Iff.mpr",
+      "Int",
+      "Int.add_one_le_of_lt",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "Int.instNegInt",
+      "Int.instSub",
+      "Int.natCast_add",
+      "Int.natCast_nonneg",
+      "Int.sub_eq_zero_of_eq",
+      "Int.sub_nonneg_of_le",
+      "IntermediateField",
+      "IntermediateField.adjoin",
+      "IntermediateField.adjoin.finrank",
+      "IntermediateField.algebra'",
+      "IntermediateField.instCompleteLattice",
+      "IntermediateField.instSetLike",
+      "IntermediateField.module'",
+      "IntermediateField.toField",
+      "IntermediateField.topEquiv",
+      "Irreducible",
+      "Irreducible.isUnit_or_isUnit",
+      "Irreducible.not_isUnit",
+      "IsDomain.of_isSimpleRing",
+      "IsDomain.to_noZeroDivisors",
+      "IsIntegral",
+      "IsLocalRing.toNontrivial",
+      "IsScalarTower.left",
+      "IsUnit",
+      "LT.lt",
+      "LT.lt.ne'",
+      "Lattice.toSemilatticeSup",
+      "Lean.Omega.Coeffs.ofList",
+      "Lean.Omega.Constraint.addEquality_sat",
+      "Lean.Omega.Constraint.addInequality_sat",
+      "Lean.Omega.Constraint.combine_sat'",
+      "Lean.Omega.Constraint.isImpossible",
+      "Lean.Omega.Constraint.mk",
+      "Lean.Omega.Constraint.not_sat'_of_isImpossible",
+      "Lean.Omega.Int.add_congr",
+      "Lean.Omega.Int.ofNat_congr",
+      "Lean.Omega.Int.ofNat_le_of_le",
+      "Lean.Omega.Int.ofNat_lt_of_lt",
+      "Lean.Omega.Int.sub_congr",
+      "Lean.Omega.LinearCombo",
+      "Lean.Omega.LinearCombo.add_eval",
+      "Lean.Omega.LinearCombo.coordinate",
+      "Lean.Omega.LinearCombo.coordinate_eval_1",
+      "Lean.Omega.LinearCombo.coordinate_eval_5",
+      "Lean.Omega.LinearCombo.coordinate_eval_6",
+      "Lean.Omega.LinearCombo.eval",
+      "Lean.Omega.LinearCombo.instAdd",
+      "Lean.Omega.LinearCombo.instSub",
+      "Lean.Omega.LinearCombo.mk",
+      "Lean.Omega.LinearCombo.sub_eval",
+      "Lean.Omega.combo_sat'",
+      "Lean.Omega.tidy_sat",
+      "LieAlgebra.ofAssociativeAlgebra",
+      "LieAlgebra.toModule",
+      "LieRing.ofAssociativeRing",
+      "LieRing.toAddCommGroup",
+      "LinearEquiv.finrank_eq",
+      "List.cons",
+      "List.nil",
+      "Membership.mem",
+      "Module.finrank",
+      "Module.toDistribMulAction",
+      "Monoid.toMulOneClass",
+      "Monoid.toNatPow",
+      "MonoidHom",
+      "MonoidHom.id",
+      "MonoidHom.instFunLike",
+      "MonoidHomClass.toOneHomClass",
+      "MonoidWithZero.toMonoid",
+      "MonoidWithZeroHomClass.toMonoidHomClass",
+      "MulOne.toMul",
+      "MulOne.toOne",
+      "MulOneClass.toMulOne",
+      "MulZeroClass.mul_zero",
+      "MulZeroClass.toMul",
+      "MulZeroClass.toZero",
+      "MulZeroOneClass.toMulOneClass",
+      "Nat",
+      "Nat.Prime",
+      "Nat.Prime.pos",
+      "Nat.cast",
+      "Nat.decLt",
+      "Nat.instPreorder",
+      "Nat.le_of_not_lt",
+      "Nat.lt_or_gt_of_ne",
+      "Ne",
+      "Neg.neg",
+      "NegZeroClass.toZero",
+      "NonAssocRing.toNonUnitalNonAssocRing",
+      "NonAssocSemiring.toMulZeroOneClass",
+      "NonAssocSemiring.toNonUnitalNonAssocSemiring",
+      "NonUnitalAlgSemiHomClass.toDistribMulActionSemiHomClass",
+      "NonUnitalCommRing.toNonUnitalCommSemiring",
+      "NonUnitalCommRing.toNonUnitalNonAssocCommRing",
+      "NonUnitalCommSemiring.toNonUnitalSemiring",
+      "NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing",
+      "NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring",
+      "NonUnitalNonAssocSemiring.toAddCommMonoid",
+      "NonUnitalNonAssocSemiring.toDistrib",
+      "NonUnitalNonAssocSemiring.toMulZeroClass",
+      "NonUnitalSemiring.toSemigroupWithZero",
+      "Not",
+      "OfNat.ofNat",
+      "One.toOfNat1",
+      "Option.none",
+      "Option.some",
+      "Or",
+      "Or.casesOn",
+      "Or.elim",
+      "Or.inl",
+      "Or.inr",
+      "OrderTop.toTop",
+      "PartialOrder.toPreorder",
+      "Polynomial",
+      "Polynomial.C",
+      "Polynomial.Monic",
+      "Polynomial.Monic.ne_zero",
+      "Polynomial.X",
+      "Polynomial.aeval",
+      "Polynomial.aeval_C",
+      "Polynomial.aeval_X",
+      "Polynomial.algebraOfAlgebra",
+      "Polynomial.coeff",
+      "Polynomial.commRing",
+      "Polynomial.eq_C_of_natDegree_eq_zero",
+      "Polynomial.eval₂",
+      "Polynomial.instMul",
+      "Polynomial.instOne",
+      "Polynomial.instSub",
+      "Polynomial.instZero",
+      "Polynomial.leadingCoeff",
+      "Polynomial.leadingCoeff_C",
+      "Polynomial.leadingCoeff_mul",
+      "Polynomial.monic_X_pow_sub_C",
+      "Polynomial.natDegree",
+      "Polynomial.natDegree_X_pow_sub_C",
+      "Polynomial.natDegree_eq_zero_of_isUnit",
+      "Polynomial.natDegree_mul",
+      "Polynomial.ring",
+      "Polynomial.semiring",
+      "Preorder.toLE",
+      "Ring.toAddGroupWithOne",
+      "Ring.toNonAssocRing",
+      "Ring.toSemiring",
+      "RingHom",
+      "RingHom.instFunLike",
+      "RingHom.instRingHomClass",
+      "RingHomClass.toMonoidWithZeroHomClass",
+      "Semifield.toCommSemiring",
+      "Semifield.toDivisionSemiring",
+      "Semigroup.toMul",
+      "SemigroupWithZero.toSemigroup",
+      "SemilatticeSup.toPartialOrder",
+      "Semiring.toMonoidWithZero",
+      "Semiring.toNonAssocSemiring",
+      "Set",
+      "Set.instSingletonSet",
+      "SetLike.instMembership",
+      "Singleton.singleton",
+      "SubNegMonoid.toSub",
+      "SubNegZeroMonoid.toNegZeroClass",
+      "SubtractionCommMonoid.toSubtractionMonoid",
+      "SubtractionMonoid.toSubNegMonoid",
+      "SubtractionMonoid.toSubNegZeroMonoid",
+      "Subtype",
+      "Top.top",
+      "Trans.trans",
+      "Zero.toOfNat0",
+      "algebraMap",
+      "congr",
+      "congrArg",
+      "congrFun'",
+      "id",
+      "instAddNat",
+      "instDecidableEqBool",
+      "instDecidableEqNat",
+      "instHAdd",
+      "instHMul",
+      "instHPow",
+      "instHSub",
+      "instLTNat",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "instTransEq",
+      "le_of_le_of_eq",
+      "map_one",
+      "map_pow",
+      "map_sub",
+      "minpoly",
+      "minpoly.dvd",
+      "minpoly.irreducible",
+      "minpoly.monic",
+      "minpoly.ne_zero",
+      "mul_one",
+      "of_decide_eq_true",
+      "one_mul",
+      "outParam",
+      "semigroupDvd",
+      "sub_eq_zero"
+    ],
+    "returned_and_referenced": [
+      {
+        "declaration": "Irreducible",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q2",
+            8
+          ]
+        ],
+        "exact_name_body_lines": [
+          18
+        ]
+      },
+      {
+        "declaration": "Irreducible.not_isUnit",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q2",
+            1
+          ]
+        ],
+        "exact_name_body_lines": []
+      },
+      {
+        "declaration": "Polynomial.Monic",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q1",
+            5
+          ]
+        ],
+        "exact_name_body_lines": []
+      },
+      {
+        "declaration": "Polynomial.monic_X_pow_sub_C",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q1",
+            1
+          ]
+        ],
+        "exact_name_body_lines": [
+          14
+        ]
+      },
+      {
+        "declaration": "Polynomial.natDegree",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q5",
+            6
+          ]
+        ],
+        "exact_name_body_lines": []
+      },
+      {
+        "declaration": "Polynomial.natDegree_X_pow_sub_C",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q3",
+            1
+          ]
+        ],
+        "exact_name_body_lines": [
+          16
+        ]
+      },
+      {
+        "declaration": "Polynomial.natDegree_eq_zero_of_isUnit",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q5",
+            2
+          ]
+        ],
+        "exact_name_body_lines": [
+          66
+        ]
+      },
+      {
+        "declaration": "Polynomial.natDegree_mul",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q4",
+            1
+          ]
+        ],
+        "exact_name_body_lines": [
+          40,
+          69
+        ]
+      }
+    ]
+  }
+}

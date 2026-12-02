@@ -1,0 +1,1159 @@
+{
+  "case_id": "FateH034-kimi-Automatic",
+  "benchmark": "FATE-H",
+  "problem": "Problem_34",
+  "provider": "kimi",
+  "workflow": "Filled Siblings · Joint10",
+  "declaration": "LeanNavCases.FateH034.Kimi.Automatic.not_irreducible_iff_finrank_lt",
+  "module": "LeanNavCases.FateH034.Kimi.Automatic",
+  "source_file": "LeanNavCases/FateH034/Kimi/Automatic.lean",
+  "accepted_body_sha256": "42ec88c281eb35487880b088a9decb0d86290c40ea6853a62838edd0f334f596",
+  "trace_sha256": "3d4db54f1e7af2c163bb02d7293b6da85d35cee3445a71d3b8aeaa3ed9b51b7d",
+  "attempts": [
+    {
+      "attempt": 0,
+      "accepted": false,
+      "file": "history/FateH034-kimi-Automatic/attempt-0.txt"
+    },
+    {
+      "attempt": 1,
+      "accepted": false,
+      "file": "history/FateH034-kimi-Automatic/attempt-1.txt"
+    },
+    {
+      "attempt": 2,
+      "accepted": false,
+      "file": "history/FateH034-kimi-Automatic/attempt-2.txt"
+    },
+    {
+      "attempt": 3,
+      "accepted": true,
+      "file": "LeanNavCases/FateH034/Kimi/Automatic.lean"
+    }
+  ],
+  "search_rounds": [
+    {
+      "before_attempt": 1,
+      "trace_sequence": 35,
+      "queries": [
+        {
+          "query_id": "Q1",
+          "query": "Irreducibility criterion for the polynomial X^q - C b over a field, where q is prime and b is not a q-th power in the field (Capelli/Vahlen style X_pow_sub_C irreducible lemma)",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "X_pow_sub_C_irreducible_of_prime",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "X_pow_sub_C_irreducible_iff_of_prime",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "X_pow_sub_C_irreducible_of_prime_pow",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "X_pow_sub_C_irreducible_iff_of_prime_pow",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "X_pow_sub_C_irreducible_iff_forall_prime_of_odd",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "X_pow_sub_C_irreducible_iff_of_odd",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "X_pow_sub_C_irreducible_of_odd",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "irreducible_X_pow_sub_C_of_root_adjoin_eq_top",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "ne_zero_of_irreducible_X_pow_sub_C'",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "X_pow_mul_sub_C_irreducible",
+              "scored_via": "dense"
+            }
+          ]
+        },
+        {
+          "query_id": "Q2",
+          "query": "Signature and argument order of `minpoly.eq_of_irreducible_of_monic` for showing minpoly E a equals a given irreducible monic polynomial having a as a root",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "IsAdjoinRootMonic.minpoly_eq",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "minpoly.unique",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "minpoly.irreducible",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "IsIntegrallyClosed.minpoly.unique",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "minpoly.unique'",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "minpoly.IsIntegrallyClosed.unique_of_degree_le_degree_minpoly",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "minpoly.monic",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "IsPrimitiveRoot.minpoly_eq_cyclotomic_of_irreducible",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "minpoly.unique_of_degree_le_degree_minpoly",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "AdjoinRoot.minpoly_powerBasis_gen_of_monic",
+              "scored_via": "dense"
+            }
+          ]
+        },
+        {
+          "query_id": "Q3",
+          "query": "Finite rank of a simple field extension: `Module.finrank E E⟮a⟯` equals the natDegree of `minpoly E a`, and computing `Module.finrank E E'` via `⊤ = IntermediateField.adjoin E {a}`",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "IntermediateField.adjoin.finrank",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "Algebra.adjoin.powerBasis_dim",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "PowerBasis.ofAdjoinEqTop_dim",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "IsAdjoinRootMonic.finrank",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "PowerBasis.ofAdjoinEqTop'_dim",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "IntermediateField.adjoin.powerBasis_dim",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "PowerBasis.ofGenMemAdjoin'_dim",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "IntermediateField.relfinrank_bot_left",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "Algebra.adjoin.powerBasis'_dim",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "IsAdjoinRootMonic.powerBasis_dim",
+              "scored_via": "dense"
+            }
+          ]
+        },
+        {
+          "query_id": "Q4",
+          "query": "natDegree of the polynomial X ^ q - C b equals q for nonzero q, and its Monic nature",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Polynomial.natDegree_X_pow_sub_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "Polynomial.monic_X_pow_sub_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "Polynomial.degree_X_pow_sub_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "Polynomial.monic_X_pow_sub",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "Polynomial.monic_X_pow",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "Polynomial.natDegree_X_sub_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "Polynomial.degree_X_sub_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "Polynomial.degree_X_pow_add_C",
+              "scored_via": "sibling"
+            },
+            {
+              "rank": 9,
+              "declaration": "Polynomial.isMonicOfDegree_monomial_one",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "Polynomial.isMonicOfDegree_X_pow",
+              "scored_via": "dense"
+            }
+          ]
+        },
+        {
+          "query_id": "Q5",
+          "query": "Degree comparison: if a is a root of a reducible polynomial p of degree q, then the natDegree of minpoly E a is strictly less than q (minpoly divides p, proper divisor has smaller degree)",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "minpoly.degree_le_of_ne_zero",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "Polynomial.natDegree_le_of_dvd",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "minpoly.min",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "minpoly.dvd",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "Polynomial.degree_div_lt",
+              "scored_via": "sibling"
+            },
+            {
+              "rank": 6,
+              "declaration": "natDegree_minpolyDiv_lt",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "minpoly.natDegree_le",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "minpoly.degree_dvd",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "minpoly.degree_le",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "minpoly.IsIntegrallyClosed.degree_le_of_ne_zero",
+              "scored_via": "dense"
+            }
+          ]
+        }
+      ],
+      "search_operations": []
+    },
+    {
+      "before_attempt": 2,
+      "trace_sequence": 67,
+      "queries": [
+        {
+          "query_id": "Q1",
+          "query": "minpoly.eq_of_irreducible_of_monic theorem statement direction equality between minpoly and a polynomial that is irreducible monic and has the element as root",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "IsAdjoinRootMonic.minpoly_eq",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "minpoly.unique",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "IsIntegrallyClosed.minpoly.unique",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "minpoly.unique'",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "minpoly.unique_of_degree_le_degree_minpoly",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "minpoly.irreducible",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "minpoly.IsIntegrallyClosed.unique_of_degree_le_degree_minpoly",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "minpoly.min",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "IsPrimitiveRoot.minpoly_eq_cyclotomic_of_irreducible",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "Polynomial.monic_generator_eq_minpoly",
+              "scored_via": "dense"
+            }
+          ]
+        },
+        {
+          "query_id": "Q2",
+          "query": "irreducibility of X^n - C a over a field when n is prime and a is not an nth power; theorem name and assumptions",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "X_pow_sub_C_irreducible_of_prime",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "X_pow_sub_C_irreducible_iff_of_prime",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "X_pow_sub_C_irreducible_of_prime_pow",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "X_pow_sub_C_irreducible_iff_of_prime_pow",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "X_pow_sub_C_irreducible_iff_of_odd",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "X_pow_sub_C_irreducible_iff_forall_prime_of_odd",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "X_pow_sub_C_irreducible_of_odd",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "irreducible_X_pow_sub_C_of_root_adjoin_eq_top",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "pow_ne_of_irreducible_X_pow_sub_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "X_pow_mul_sub_C_irreducible",
+              "scored_via": "dense"
+            }
+          ]
+        },
+        {
+          "query_id": "Q3",
+          "query": "finite rank of adjoin singleton equals natural degree of minimal polynomial IntermediateField.adjoin.finrank",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "IntermediateField.adjoin.finrank",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "Algebra.adjoin.powerBasis_dim",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "IntermediateField.adjoin.powerBasis_dim",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "PowerBasis.ofAdjoinEqTop'_dim",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "PowerBasis.ofAdjoinEqTop_dim",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "Algebra.adjoin.powerBasis'_dim",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "PowerBasis.ofGenMemAdjoin'_dim",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "IsAdjoinRootMonic.powerBasis_dim",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "minpoly.degree_dvd",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "Algebra.adjoin.powerBasis",
+              "scored_via": "dense"
+            }
+          ]
+        },
+        {
+          "query_id": "Q4",
+          "query": "linear equivalence between top intermediate field as subtype and ambient field; finrank preserved by LinearEquiv.finrank_eq",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "IntermediateField.topEquiv",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "IntermediateField.topEquiv_apply",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "LinearEquiv.ofTop_apply",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "IntermediateField.finrank_top'",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "LinearEquiv.coe_ofTop_symm_apply",
+              "scored_via": "sibling"
+            },
+            {
+              "rank": 6,
+              "declaration": "IntermediateField.relfinrank_top_right",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "LinearEquiv.ofTop",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "IntermediateField.finrank_eq_finrank_subalgebra",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "LinearEquiv.ofInjectiveOfFinrankEq",
+              "scored_via": "sibling"
+            },
+            {
+              "rank": 10,
+              "declaration": "IntermediateField.finrank_top",
+              "scored_via": "dense"
+            }
+          ]
+        },
+        {
+          "query_id": "Q5",
+          "query": "natural degree of X^n - C a polynomial is n for nonzero coefficient or exponent; monic X pow sub C",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Polynomial.monic_X_pow_sub_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "Polynomial.degree_X_pow_sub_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "Polynomial.natDegree_X_pow_sub_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "Polynomial.monic_X_pow_sub",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "Polynomial.degree_X_pow",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "Polynomial.monic_X_pow",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "Polynomial.natDegree_X_sub_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "Polynomial.IsMonicOfDegree.natDegree_sub_X_pow",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "Polynomial.degree_X_sub_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "Polynomial.natDegree_X_pow",
+              "scored_via": "dense"
+            }
+          ]
+        }
+      ],
+      "search_operations": []
+    },
+    {
+      "before_attempt": 3,
+      "trace_sequence": 99,
+      "queries": [
+        {
+          "query_id": "Q1",
+          "query": "Mathlib lemma: over a field, for prime q, X^q - C b is irreducible iff b is not a q-th power; especially the direction deriving Irreducible (X^q - C b) from q.Prime and ∀ c, c^q ≠ b.",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "X_pow_sub_C_irreducible_of_prime",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "X_pow_sub_C_irreducible_iff_of_prime",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "X_pow_sub_C_irreducible_iff_of_prime_pow",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "X_pow_sub_C_irreducible_of_prime_pow",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "X_pow_sub_C_irreducible_iff_forall_prime_of_odd",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "X_pow_sub_C_irreducible_iff_of_odd",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "X_pow_sub_C_irreducible_of_odd",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "pow_ne_of_irreducible_X_pow_sub_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "Irreducible.natSepDegree_eq_one_iff_of_monic'",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "ne_zero_of_irreducible_X_pow_sub_C'",
+              "scored_via": "dense"
+            }
+          ]
+        },
+        {
+          "query_id": "Q2",
+          "query": "Minimal polynomial uniqueness: a monic irreducible polynomial over E with a as root equals minpoly E a; clarify root hypothesis using Polynomial.aeval a p = 0 versus eval₂ and required IsIntegral.",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "IsIntegrallyClosed.minpoly.unique",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "minpoly.unique",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "minpoly.unique_of_degree_le_degree_minpoly",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "minpoly.IsIntegrallyClosed.unique_of_degree_le_degree_minpoly",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "minpoly.unique'",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "minpoly.aeval",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "IsAdjoinRootMonic.minpoly_eq",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "minpoly.monic",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "minpoly.irreducible",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "minpoly.min",
+              "scored_via": "dense"
+            }
+          ]
+        },
+        {
+          "query_id": "Q3",
+          "query": "Degree of a simple field extension: if top equals IntermediateField.adjoin E {a} and a is integral, relate Module.finrank E E' to (minpoly E a).natDegree.",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "IntermediateField.adjoin.finrank",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "Algebra.adjoin.powerBasis_dim",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "minpoly.degree_dvd",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "IntermediateField.adjoin.powerBasis_dim",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "PowerBasis.ofAdjoinEqTop_dim",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "PowerBasis.ofGenMemAdjoin'_dim",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "Algebra.adjoin.powerBasis'_dim",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "Field.primitive_element_iff_minpoly_natDegree_eq",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "IntermediateField.adjoin.finiteDimensional",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "IsAdjoinRootMonic.finrank",
+              "scored_via": "dense"
+            }
+          ]
+        },
+        {
+          "query_id": "Q4",
+          "query": "Degree and monicness of the polynomial X^n - C a over a semiring/field: natDegree (X^n - C a)=n and Monic (X^n - C a), with hypotheses n≠0 or a arbitrary/nonzero.",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Polynomial.monic_X_pow_sub_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "Polynomial.natDegree_X_pow_sub_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "Polynomial.degree_X_pow_sub_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "Polynomial.monic_X_pow",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "Polynomial.degree_X_sub_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "Polynomial.natDegree_X_sub_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "Polynomial.isMonicOfDegree_X_pow",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "Polynomial.monic_X_pow_sub",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "Polynomial.monic_X_pow_add_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "Polynomial.monic_X_sub_C",
+              "scored_via": "dense"
+            }
+          ]
+        },
+        {
+          "query_id": "Q5",
+          "query": "Closing an arbitrary goal from False after deriving q<q with Nat.lt_irrefl: use False.elim/exfalso/absurd so a False proof can prove ¬Irreducible (X^q - C b).",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "ne_zero_of_irreducible_X_pow_sub_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "Mathlib.Tactic.ITauto.Proof.exfalso",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "Mathlib.Tactic.ITauto.IProp.false.elim",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "Mathlib.Tactic.ITauto.Proof.exfalso'",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "IsEmpty.elim'",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "Mathlib.Tactic.Linarith.LinarithConfig.exfalso",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "instIsEmptyFalse",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "Lean.Meta.instFastIsEmptyFalse",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "Mathlib.Tactic.ITauto.Proof.exfalso'.elim",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "by_contradiction",
+              "scored_via": "dense"
+            }
+          ]
+        }
+      ],
+      "search_operations": []
+    }
+  ],
+  "graph_discovered_and_used": [],
+  "compiled_proof": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "external_body_constants": [
+      "AddCommMonoid.toAddMonoid",
+      "AddGroup.toSubNegMonoid",
+      "AddGroupWithOne.toAddGroup",
+      "AddGroupWithOne.toAddMonoidWithOne",
+      "AddMonoid.toAddZeroClass",
+      "AddZero.toZero",
+      "AddZeroClass.toAddZero",
+      "AlgHom",
+      "AlgHom.algHomClass",
+      "AlgHom.funLike",
+      "AlgHomClass.toRingHomClass",
+      "Algebra",
+      "Algebra.id",
+      "Algebra.toModule",
+      "Algebra.toSMul",
+      "And",
+      "And.intro",
+      "BoundedOrder.toOrderTop",
+      "CharZero",
+      "CommRing.toCommSemiring",
+      "CommRing.toNonUnitalCommRing",
+      "CommRing.toRing",
+      "CommSemiring.toSemiring",
+      "CompleteLattice.toBoundedOrder",
+      "CompleteLattice.toLattice",
+      "DFunLike.coe",
+      "DistribMulAction.toMulAction",
+      "DivisionRing.toRing",
+      "DivisionSemiring.toSemiring",
+      "Eq",
+      "Eq.mp",
+      "Eq.mpr",
+      "Eq.refl",
+      "Eq.symm",
+      "Eq.trans",
+      "EuclideanDomain.toCommRing",
+      "Exists.intro",
+      "Fact",
+      "Fact.out",
+      "False.elim",
+      "Field",
+      "Field.henselian",
+      "Field.toCommRing",
+      "Field.toDivisionRing",
+      "Field.toEuclideanDomain",
+      "Field.toSemifield",
+      "HPow.hPow",
+      "HSub.hSub",
+      "HenselianLocalRing.toIsLocalRing",
+      "Iff.intro",
+      "IntermediateField",
+      "IntermediateField.adjoin",
+      "IntermediateField.adjoin.finrank",
+      "IntermediateField.finrank_top'",
+      "IntermediateField.instCompleteLattice",
+      "IntermediateField.instSetLike",
+      "IntermediateField.module'",
+      "IntermediateField.toField",
+      "Irreducible",
+      "IsIntegral",
+      "IsLocalRing.toNontrivial",
+      "IsScalarTower.left",
+      "LT.lt",
+      "LT.lt.ne'",
+      "Lattice.toSemilatticeSup",
+      "LieAlgebra.ofAssociativeAlgebra",
+      "LieAlgebra.toModule",
+      "LieRing.ofAssociativeRing",
+      "Membership.mem",
+      "Module.finrank",
+      "Module.toDistribMulAction",
+      "Monoid.toNatPow",
+      "MonoidWithZero.toMonoid",
+      "MonoidWithZeroHomClass.toMonoidHomClass",
+      "MulZeroClass.toZero",
+      "Nat",
+      "Nat.Prime",
+      "Nat.Prime.pos",
+      "Nat.instPreorder",
+      "Nat.lt_irrefl",
+      "Ne",
+      "NonAssocRing.toNonUnitalNonAssocRing",
+      "NonAssocSemiring.toMulZeroOneClass",
+      "NonUnitalCommRing.toNonUnitalNonAssocCommRing",
+      "NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing",
+      "NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring",
+      "NonUnitalNonAssocSemiring.toAddCommMonoid",
+      "NonUnitalNonAssocSemiring.toMulZeroClass",
+      "Not",
+      "OfNat.ofNat",
+      "OrderTop.toTop",
+      "PartialOrder.toPreorder",
+      "Polynomial",
+      "Polynomial.C",
+      "Polynomial.Monic",
+      "Polynomial.X",
+      "Polynomial.aeval",
+      "Polynomial.aeval_C",
+      "Polynomial.aeval_X",
+      "Polynomial.aeval_sub",
+      "Polynomial.algebraOfAlgebra",
+      "Polynomial.eval₂",
+      "Polynomial.instSub",
+      "Polynomial.monic_X_pow_sub_C",
+      "Polynomial.natDegree",
+      "Polynomial.natDegree_X_pow_sub_C",
+      "Polynomial.semiring",
+      "Preorder.toLE",
+      "Ring.toAddGroupWithOne",
+      "Ring.toNonAssocRing",
+      "Ring.toSemiring",
+      "RingHom",
+      "RingHom.instFunLike",
+      "RingHomClass.toMonoidWithZeroHomClass",
+      "Semifield.toCommSemiring",
+      "Semifield.toDivisionSemiring",
+      "SemilatticeSup.toPartialOrder",
+      "Semiring.toMonoidWithZero",
+      "Semiring.toNonAssocSemiring",
+      "Set",
+      "Set.instSingletonSet",
+      "SetLike.instMembership",
+      "Singleton.singleton",
+      "SubNegMonoid.toAddMonoid",
+      "SubNegMonoid.toSub",
+      "Subtype",
+      "Top.top",
+      "True",
+      "X_pow_sub_C_irreducible_of_prime",
+      "Zero.toOfNat0",
+      "algebraMap",
+      "congr",
+      "congrArg",
+      "congrFun'",
+      "eq_self",
+      "id",
+      "instHPow",
+      "instHSub",
+      "instLTNat",
+      "instOfNatNat",
+      "map_pow",
+      "minpoly",
+      "minpoly.eq_of_irreducible_of_monic",
+      "of_eq_true",
+      "sub_self"
+    ],
+    "returned_and_referenced": [
+      {
+        "declaration": "IntermediateField.adjoin.finrank",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q3",
+            1
+          ],
+          [
+            2,
+            "Q3",
+            1
+          ],
+          [
+            3,
+            "Q3",
+            1
+          ]
+        ],
+        "exact_name_body_lines": [
+          21
+        ]
+      },
+      {
+        "declaration": "IntermediateField.finrank_top'",
+        "occurrences_repair_query_rank": [
+          [
+            2,
+            "Q4",
+            4
+          ]
+        ],
+        "exact_name_body_lines": [
+          20
+        ]
+      },
+      {
+        "declaration": "Polynomial.monic_X_pow_sub_C",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q4",
+            2
+          ],
+          [
+            2,
+            "Q5",
+            1
+          ],
+          [
+            3,
+            "Q4",
+            1
+          ]
+        ],
+        "exact_name_body_lines": [
+          15
+        ]
+      },
+      {
+        "declaration": "Polynomial.natDegree_X_pow_sub_C",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q4",
+            1
+          ],
+          [
+            2,
+            "Q5",
+            3
+          ],
+          [
+            3,
+            "Q4",
+            2
+          ]
+        ],
+        "exact_name_body_lines": [
+          23
+        ]
+      },
+      {
+        "declaration": "X_pow_sub_C_irreducible_of_prime",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q1",
+            1
+          ],
+          [
+            2,
+            "Q2",
+            1
+          ],
+          [
+            3,
+            "Q1",
+            1
+          ]
+        ],
+        "exact_name_body_lines": [
+          13
+        ]
+      }
+    ]
+  }
+}

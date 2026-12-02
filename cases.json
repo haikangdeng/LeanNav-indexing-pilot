@@ -1,0 +1,114 @@
+{
+  "paper_selection": "20261128-final-proving",
+  "attempt_numbering": "0 = initial; 1 and later = repairs",
+  "cases": [
+    {
+      "case_id": "FateH034-gemini-CompilerOnly",
+      "problem": "Problem_34",
+      "declaration": "LeanNavCases.FateH034.Gemini.CompilerOnly.not_irreducible_iff_finrank_lt",
+      "source_file": "LeanNavCases/FateH034/Gemini/CompilerOnly.lean",
+      "metadata": "metadata/FateH034-gemini-CompilerOnly.json",
+      "attempts": 4,
+      "search_rounds": 0
+    },
+    {
+      "case_id": "FateH034-gemini-Automatic",
+      "problem": "Problem_34",
+      "declaration": "LeanNavCases.FateH034.Gemini.Automatic.not_irreducible_iff_finrank_lt",
+      "source_file": "LeanNavCases/FateH034/Gemini/Automatic.lean",
+      "metadata": "metadata/FateH034-gemini-Automatic.json",
+      "attempts": 2,
+      "search_rounds": 1
+    },
+    {
+      "case_id": "FateH034-gemini-Interactive",
+      "problem": "Problem_34",
+      "declaration": "LeanNavCases.FateH034.Gemini.Interactive.not_irreducible_iff_finrank_lt",
+      "source_file": "LeanNavCases/FateH034/Gemini/Interactive.lean",
+      "metadata": "metadata/FateH034-gemini-Interactive.json",
+      "attempts": 2,
+      "search_rounds": 1
+    },
+    {
+      "case_id": "FateH034-kimi-CompilerOnly",
+      "problem": "Problem_34",
+      "declaration": "LeanNavCases.FateH034.Kimi.CompilerOnly.not_irreducible_iff_finrank_lt",
+      "source_file": "LeanNavCases/FateH034/Kimi/CompilerOnly.lean",
+      "metadata": "metadata/FateH034-kimi-CompilerOnly.json",
+      "attempts": 8,
+      "search_rounds": 0
+    },
+    {
+      "case_id": "FateH034-kimi-Automatic",
+      "problem": "Problem_34",
+      "declaration": "LeanNavCases.FateH034.Kimi.Automatic.not_irreducible_iff_finrank_lt",
+      "source_file": "LeanNavCases/FateH034/Kimi/Automatic.lean",
+      "metadata": "metadata/FateH034-kimi-Automatic.json",
+      "attempts": 4,
+      "search_rounds": 3
+    },
+    {
+      "case_id": "FateH034-kimi-Interactive",
+      "problem": "Problem_34",
+      "declaration": "LeanNavCases.FateH034.Kimi.Interactive.not_irreducible_iff_finrank_lt",
+      "source_file": "LeanNavCases/FateH034/Kimi/Interactive.lean",
+      "metadata": "metadata/FateH034-kimi-Interactive.json",
+      "attempts": 2,
+      "search_rounds": 1
+    },
+    {
+      "case_id": "FateH007-gemini-CompilerOnly",
+      "problem": "Problem_7",
+      "declaration": "LeanNavCases.FateH007.Gemini.CompilerOnly.le_centralizer_centralizer_of_centralizer_eq_bot",
+      "source_file": "LeanNavCases/FateH007/Gemini/CompilerOnly.lean",
+      "metadata": "metadata/FateH007-gemini-CompilerOnly.json",
+      "attempts": 2,
+      "search_rounds": 0
+    },
+    {
+      "case_id": "FateH007-gemini-Automatic",
+      "problem": "Problem_7",
+      "declaration": "LeanNavCases.FateH007.Gemini.Automatic.le_centralizer_centralizer_of_centralizer_eq_bot",
+      "source_file": "LeanNavCases/FateH007/Gemini/Automatic.lean",
+      "metadata": "metadata/FateH007-gemini-Automatic.json",
+      "attempts": 1,
+      "search_rounds": 0
+    },
+    {
+      "case_id": "FateH007-gemini-Interactive",
+      "problem": "Problem_7",
+      "declaration": "LeanNavCases.FateH007.Gemini.Interactive.le_centralizer_centralizer_of_centralizer_eq_bot",
+      "source_file": "LeanNavCases/FateH007/Gemini/Interactive.lean",
+      "metadata": "metadata/FateH007-gemini-Interactive.json",
+      "attempts": 3,
+      "search_rounds": 2
+    },
+    {
+      "case_id": "FateH007-kimi-CompilerOnly",
+      "problem": "Problem_7",
+      "declaration": "LeanNavCases.FateH007.Kimi.CompilerOnly.le_centralizer_centralizer_of_centralizer_eq_bot",
+      "source_file": "LeanNavCases/FateH007/Kimi/CompilerOnly.lean",
+      "metadata": "metadata/FateH007-kimi-CompilerOnly.json",
+      "attempts": 3,
+      "search_rounds": 0
+    },
+    {
+      "case_id": "FateH007-kimi-Automatic",
+      "problem": "Problem_7",
+      "declaration": "LeanNavCases.FateH007.Kimi.Automatic.le_centralizer_centralizer_of_centralizer_eq_bot",
+      "source_file": "LeanNavCases/FateH007/Kimi/Automatic.lean",
+      "metadata": "metadata/FateH007-kimi-Automatic.json",
+      "attempts": 2,
+      "search_rounds": 1
+    },
+    {
+      "case_id": "FateH007-kimi-Interactive",
+      "problem": "Problem_7",
+      "declaration": "LeanNavCases.FateH007.Kimi.Interactive.le_centralizer_centralizer_of_centralizer_eq_bot",
+      "source_file": "LeanNavCases/FateH007/Kimi/Interactive.lean",
+      "metadata": "metadata/FateH007-kimi-Interactive.json",
+      "attempts": 2,
+      "search_rounds": 1
+    }
+  ]
+}

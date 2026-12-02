@@ -1,0 +1,47 @@
+intro h hh
+rw [Subgroup.mem_centralizer_iff]
+intro c hc
+have h_inv : h⁻¹ ∈ H := inv_mem hh
+have hy : h * c * h⁻¹ * c⁻¹ ∈ H := by
+  have step1 : c * h⁻¹ * c⁻¹ ∈ H := Subgroup.Normal.conj_mem h⁻¹ h_inv c
+  have step2 : h * (c * h⁻¹ * c⁻¹) ∈ H := mul_mem hh step1
+  have eq : h * (c * h⁻¹ * c⁻¹) = h * c * h⁻¹ * c⁻¹ := by group
+  rw [← eq]
+  exact step2
+have H_cent : ∀ y ∈ H, (∀ k ∈ K, y * k = k * y) → y = 1 := by
+  intro y hy hyK
+  have h_in_cent : (⟨y, hy⟩ : H) ∈ Subgroup.centralizer (K.subgroupOf H) := by
+    intro k hk
+    apply Subtype.ext
+    exact (hyK k.val hk).symm
+  have h_bot : (⟨y, hy⟩ : H) ∈ (⊥ : Subgroup H) := h2 ▸ h_in_cent
+  have h_bot_eq : (⟨y, hy⟩ : H) = 1 := Subgroup.mem_bot.mp h_bot
+  exact congrArg Subtype.val h_bot_eq
+have hc_comm : ∀ x ∈ K, x * c = c * x := Subgroup.mem_centralizer_iff.mp hc
+have hc_inv_comm : ∀ x ∈ K, x * c⁻¹ = c⁻¹ * x := by
+  intro x hx
+  calc
+    x * c⁻¹ = c⁻¹ * (c * x) * c⁻¹ := by group
+    _ = c⁻¹ * (x * c) * c⁻¹ := by rw [← hc_comm x hx]
+    _ = c⁻¹ * x := by group
+have hyK : ∀ k ∈ K, (h * c * h⁻¹ * c⁻¹) * k = k * (h * c * h⁻¹ * c⁻¹) := by
+  intro k hk
+  have conj_k : h⁻¹ * k * h ∈ K := by
+    have step1 := Subgroup.Normal.conj_mem (⟨k, h1 hk⟩ : H) hk (⟨h⁻¹, h_inv⟩ : H)
+    change h⁻¹ * k * h⁻¹⁻¹ ∈ K at step1
+    have eq : h⁻¹ * k * h⁻¹⁻¹ = h⁻¹ * k * h := by group
+    have step2 : h⁻¹ * k * h⁻¹⁻¹ ∈ K := step1
+    rw [eq] at step2
+    exact step2
+  calc
+    h * c * h⁻¹ * c⁻¹ * k
+      = h * c * h⁻¹ * (c⁻¹ * k) := by group
+    _ = h * c * h⁻¹ * (k * c⁻¹) := by rw [← hc_inv_comm k hk]
+    _ = h * (c * (h⁻¹ * k * h)) * h⁻¹ * c⁻¹ := by group
+    _ = h * ((h⁻¹ * k * h) * c) * h⁻¹ * c⁻¹ := by rw [← hc_comm (h⁻¹ * k * h) conj_k]
+    _ = k * (h * c * h⁻¹ * c⁻¹) := by group
+have hy_eq_one : h * c * h⁻¹ * c⁻¹ = 1 := H_cent _ hy hyK
+calc
+  c * h = 1 * (c * h) := by group
+  _ = (h * c * h⁻¹ * c⁻¹) * (c * h) := by rw [← hy_eq_one]
+  _ = h * c := by group

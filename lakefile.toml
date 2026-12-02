@@ -1,0 +1,11 @@
+name = "leannav_indexing_pilot"
+version = "0.1.0"
+defaultTargets = ["LeanNavCases"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "5352afccd6866369be9de43f5b7ec47203555f44"
+
+[[lean_lib]]
+name = "LeanNavCases"

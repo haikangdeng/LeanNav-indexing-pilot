@@ -1,0 +1,37 @@
+have hq0 : q ≠ 0 := (Fact.out : q.Prime).ne_zero
+have hmonic : (Polynomial.X ^ q - Polynomial.C b : Polynomial E).Monic :=
+  Polynomial.monic_X_pow_sub_C b hq0
+have haeval : Polynomial.aeval a (Polynomial.X ^ q - Polynomial.C b) = 0 := by
+  rw [map_sub, Polynomial.aeval_X_pow, Polynomial.aeval_C, ha, sub_self]
+have hint : IsIntegral E a := ⟨Polynomial.X ^ q - Polynomial.C b, hmonic, haeval⟩
+have hfr : Module.finrank E E' = (minpoly E a).natDegree := by
+  have h1 : Module.finrank E ↥(⊤ : IntermediateField E E') = Module.finrank E E' :=
+    LinearEquiv.finrank_eq IntermediateField.topEquiv.toLinearEquiv
+  rw [haE] at h1
+  rw [← h1]
+  exact IntermediateField.adjoin.finrank hint
+constructor
+· intro hred
+  rw [hfr]
+  have hm := minpoly.monic hint
+  have hdvd : minpoly E a ∣ Polynomial.X ^ q - Polynomial.C b := minpoly.dvd a haeval
+  have hle : (minpoly E a).natDegree ≤ q := by
+    have h := Polynomial.natDegree_le_of_dvd hdvd hmonic.ne_zero
+    rwa [Polynomial.natDegree_X_pow_sub_C] at h
+  have hne : (minpoly E a).natDegree ≠ q := by
+    intro hdeg
+    have heq : minpoly E a = Polynomial.X ^ q - Polynomial.C b :=
+      hm.eq_of_monic_of_dvd_of_natDegree_le hmonic hdvd
+        (by rw [Polynomial.natDegree_X_pow_sub_C, hdeg])
+    have hirr := minpoly.irreducible hint
+    rw [heq] at hirr
+    exact hred hirr
+  exact lt_of_le_of_ne hle hne
+· intro hlt hirr
+  rw [hfr] at hlt
+  have heq : Polynomial.X ^ q - Polynomial.C b = minpoly E a :=
+    minpoly.eq_of_irreducible_of_monic hirr hmonic haeval
+  have hdeg : (minpoly E a).natDegree = q := by
+    rw [← heq]
+    exact Polynomial.natDegree_X_pow_sub_C
+  omega

@@ -1,0 +1,66 @@
+intro h hh
+rw [Subgroup.mem_centralizer_iff]
+intro x hx
+rw [Subgroup.mem_centralizer_iff] at hx
+let c : G := x * h * x⁻¹ * h⁻¹
+have hcH : c ∈ H := by
+  have hxh : x * h * x⁻¹ ∈ H := (inferInstance : H.Normal).conj_mem h hh x
+  dsimp [c]
+  exact H.mul_mem hxh (H.inv_mem hh)
+have hcC : c ∈ Subgroup.centralizer (K : Set G) := by
+  rw [Subgroup.mem_centralizer_iff]
+  intro k hk
+  have hkH : k ∈ H := h1 hk
+  let hH : H := ⟨h, hh⟩
+  let kH : H := ⟨k, hkH⟩
+  have hkHsub : kH ∈ K.subgroupOf H := by
+    simpa [kH] using hk
+  have ha_sub : (hH⁻¹ * kH * hH) ∈ K.subgroupOf H :=
+    (inferInstance : (K.subgroupOf H).Normal).conj_mem kH hkHsub hH⁻¹
+  have ha : h⁻¹ * k * h ∈ K := by
+    simpa [hH, kH] using ha_sub
+  have hxa : x * (h⁻¹ * k * h) = (h⁻¹ * k * h) * x := hx _ ha
+  have hxk : x * k = k * x := hx _ hk
+  have hxa_conj : x⁻¹ * (h⁻¹ * k * h) * x = h⁻¹ * k * h := by
+    rw [← hxa]
+    group
+  have hxk_conj : x * k * x⁻¹ = k := by
+    rw [hxk]
+    group
+  have hconj : c * k * c⁻¹ = k := by
+    calc
+      c * k * c⁻¹ = x * h * x⁻¹ * (h⁻¹ * k * h) * x * h⁻¹ * x⁻¹ := by
+        dsimp [c]
+        group
+      _ = x * h * (h⁻¹ * k * h) * h⁻¹ * x⁻¹ := by
+        rw [hxa_conj]
+        group
+      _ = x * k * x⁻¹ := by
+        group
+      _ = k := hxk_conj
+  have hck : c * k = k * c := by
+    have := congrArg (fun z => z * c) hconj
+    simpa [mul_assoc] using this
+  exact hck
+let cH : H := ⟨c, hcH⟩
+have hcKsub : cH ∈ Subgroup.centralizer (K.subgroupOf H) := by
+  rw [Subgroup.mem_centralizer_iff]
+  intro y hy
+  have hyG : (y : G) ∈ K := by
+    simpa using hy
+  apply Subtype.ext
+  simpa [cH] using hcC (y : G) hyG
+have hcH_eq : cH = 1 := by
+  have := hcKsub
+  rw [h2] at this
+  exact Subgroup.mem_bot.mp this
+have hc_eq : c = 1 := by
+  have := congrArg (fun z : H => (z : G)) hcH_eq
+  simpa [cH] using this
+have e1 : x * h * x⁻¹ = h := by
+  have := congrArg (fun z => z * h) hc_eq
+  simpa [c, mul_assoc] using this
+have e2 : x * h = h * x := by
+  have := congrArg (fun z => z * x) e1
+  simpa [mul_assoc] using this
+exact e2.symm

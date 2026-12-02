@@ -1,0 +1,43 @@
+classical
+let P : E[X] := X ^ q - C b
+have hqpos : 0 < q := (Fact.out : q.Prime).pos
+have hPmonic : P.Monic := by
+  dsimp [P]
+  exact Polynomial.monic_X_pow_sub_C (Nat.ne_of_gt hqpos) b
+have hP0 : P ≠ 0 := hPmonic.ne_zero
+have hroot : Polynomial.aeval a P = 0 := by
+  dsimp [P]
+  simp [ha]
+have haint : IsIntegral E a := ⟨P, hPmonic, hroot⟩
+have hfin : Module.finrank E E' = (minpoly E a).natDegree := by
+  calc
+    Module.finrank E E' = Module.finrank E (⊤ : IntermediateField E E') := by
+      exact (IntermediateField.finrank_top).symm
+    _ = Module.finrank E (IntermediateField.adjoin E {a}) := by
+      rw [haE]
+    _ = (minpoly E a).natDegree := by
+      rw [IntermediateField.finrank_adjoin_simple]
+constructor
+· intro hnot
+  have hdiv : minpoly E a ∣ P := minpoly.dvd hroot
+  have hle : (minpoly E a).natDegree ≤ q := by
+    have h := Polynomial.natDegree_le_of_dvd hdiv hP0
+    simpa [P] using h
+  have hdeg_ne : (minpoly E a).natDegree ≠ q := by
+    intro hdegm
+    have hdegP : P.natDegree = q := by simp [P]
+    have hdeg_le : P.natDegree ≤ (minpoly E a).natDegree := by
+      rw [hdegP, hdegm]
+    have hEq : minpoly E a = P :=
+      (minpoly.monic haint).eq_of_dvd_of_natDegree_le hPmonic hdiv hdeg_le
+    exact hnot (hEq ▸ minpoly.irreducible haint)
+  have hlt : (minpoly E a).natDegree < q := lt_of_le_of_ne hle hdeg_ne
+  simpa [hfin] using hlt
+· intro hlt hIrr
+  have hmin_eq : minpoly E a = P := minpoly.eq_of_irreducible hIrr hroot hPmonic
+  have hdeg : (minpoly E a).natDegree = q := by
+    rw [hmin_eq]
+    simp [P]
+  rw [hfin] at hlt
+  rw [hdeg] at hlt
+  exact (Nat.lt_irrefl q) hlt

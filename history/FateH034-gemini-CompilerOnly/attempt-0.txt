@@ -1,0 +1,82 @@
+have hq_pos : 0 < q := Nat.Prime.pos Fact.out
+
+have hf_monic : (X ^ q - C b : E[X]).Monic := by
+  apply Monic.sub_of_left (monic_X_pow q)
+  rw [degree_X_pow]
+  refine degree_C_le.trans_lt ?_
+  exact_mod_cast hq_pos
+
+have h_deg_f : (X ^ q - C b : E[X]).natDegree = q := by
+  apply natDegree_eq_of_degree_eq_some
+  rw [degree_sub_eq_left_of_degree_lt]
+  · exact degree_X_pow
+  · rw [degree_X_pow]
+    refine degree_C_le.trans_lt ?_
+    exact_mod_cast hq_pos
+
+have haeval : aeval a (X ^ q - C b : E[X]) = 0 := by
+  simp only [map_sub, map_pow, aeval_X, aeval_C, ha, sub_self]
+
+have h_alg : IsIntegral E a := ⟨X ^ q - C b, hf_monic, haeval⟩
+
+have h_div : minpoly E a ∣ X ^ q - C b := minpoly.dvd E a haeval
+
+have h_irr_minpoly : Irreducible (minpoly E a) := minpoly.irreducible h_alg
+
+have h_deg : Module.finrank E E' = (minpoly E a).natDegree := by
+  let e : (⊤ : IntermediateField E E') ≃ₗ[E] E' := IntermediateField.topEquiv.toLinearEquiv
+  rw [← LinearEquiv.finrank_eq e, haE]
+  exact IntermediateField.finrank_adjoin_eq_natDegree h_alg
+
+constructor
+· intro h_not_irr
+  rw [h_deg]
+  rcases h_div with ⟨d, hd⟩
+  have h_f_ne_zero : (X ^ q - C b : E[X]) ≠ 0 := hf_monic.ne_zero
+  have hd_ne_zero : d ≠ 0 := by
+    rintro rfl
+    rw [mul_zero] at hd
+    exact h_f_ne_zero hd.symm
+  have h_m_ne_zero : minpoly E a ≠ 0 := (minpoly.monic h_alg).ne_zero
+  have h_deg_eq : (minpoly E a).natDegree + d.natDegree = q := by
+    calc (minpoly E a).natDegree + d.natDegree = (minpoly E a * d).natDegree := (natDegree_mul h_m_ne_zero hd_ne_zero).symm
+      _ = (X ^ q - C b : E[X]).natDegree := by rw [hd]
+      _ = q := h_deg_f
+  by_contra h_ge
+  push_neg at h_ge
+  have h_d_deg : d.natDegree = 0 := by linarith
+  have hd_lead : d.leadingCoeff = 1 := by
+    have h_lead_f : (X ^ q - C b : E[X]).leadingCoeff = 1 := hf_monic
+    rw [← hd, leadingCoeff_mul, minpoly.monic h_alg, one_mul] at h_lead_f
+    exact h_lead_f.symm
+  have hd_one : d = 1 := by
+    have h_d_eq_C : d = C (d.coeff 0) := eq_C_of_natDegree_eq_zero h_d_deg
+    have h_lead_d : d.leadingCoeff = d.coeff 0 := by
+      calc d.leadingCoeff = d.coeff d.natDegree := rfl
+        _ = d.coeff 0 := by rw [h_d_deg]
+    rw [← h_lead_d, hd_lead, map_one] at h_d_eq_C
+    exact h_d_eq_C
+  have h_m_eq_f : minpoly E a = X ^ q - C b := by
+    rw [← hd, hd_one, mul_one]
+  exact h_not_irr (h_m_eq_f ▸ h_irr_minpoly)
+· intro h_lt h_irr
+  rw [h_deg] at h_lt
+  rcases h_div with ⟨c, hc⟩
+  have hc_symm : (X ^ q - C b : E[X]) = minpoly E a * c := hc.symm
+  rcases h_irr.2 _ _ hc_symm with h1 | h2
+  · exact (h_irr_minpoly.1 h1).elim
+  · have h_c_div : c ∣ 1 := isUnit_iff_dvd_one.mp h2
+    have h_c_le : c.natDegree ≤ (1 : E[X]).natDegree := natDegree_le_of_dvd h_c_div one_ne_zero
+    rw [natDegree_one] at h_c_le
+    have h_c_deg : c.natDegree = 0 := by linarith
+    have h_c_ne_zero : c ≠ 0 := by
+      rintro rfl
+      rw [mul_zero] at hc_symm
+      exact hf_monic.ne_zero hc_symm
+    have h_min_ne_zero : minpoly E a ≠ 0 := (minpoly.monic h_alg).ne_zero
+    have h_q_eq : q = (minpoly E a).natDegree := by
+      calc q = (X ^ q - C b : E[X]).natDegree := h_deg_f.symm
+        _ = (minpoly E a * c).natDegree := by rw [hc_symm]
+        _ = (minpoly E a).natDegree + c.natDegree := natDegree_mul h_min_ne_zero h_c_ne_zero
+        _ = (minpoly E a).natDegree := by rw [h_c_deg, add_zero]
+    linarith

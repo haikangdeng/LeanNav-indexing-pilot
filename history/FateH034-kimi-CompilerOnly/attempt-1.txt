@@ -1,0 +1,51 @@
+classical
+  have hqpos : 0 < q := (Fact.out : q.Prime).pos
+  have hPmonic : (X ^ q - C b : E[X]).Monic := by
+    exact Polynomial.monic_X_pow_sub_C (Nat.ne_of_gt hqpos) b
+  have hP0 : (X ^ q - C b : E[X]) ≠ 0 := hPmonic.ne_zero
+  have hroot : Polynomial.aeval a (X ^ q - C b : E[X]) = 0 := by
+    rw [map_sub, map_pow, Polynomial.aeval_X, Polynomial.aeval_C, ha, sub_self]
+  have haint : IsIntegral E a := ⟨X ^ q - C b, hPmonic, hroot⟩
+  have hfin : Module.finrank E E' = (minpoly E a).natDegree := by
+    calc
+      Module.finrank E E' = Module.finrank E (⊤ : IntermediateField E E') :=
+        (IntermediateField.finrank_top).symm
+      _ = Module.finrank E (IntermediateField.adjoin E {a}) := by
+        rw [haE]
+      _ = (minpoly E a).natDegree := IntermediateField.finrank_adjoin_simple haint
+  have hdegP_le : (X ^ q - C b : E[X]).natDegree ≤ q := by
+    calc
+      (X ^ q - C b : E[X]).natDegree ≤
+          max (X ^ q : E[X]).natDegree (C b : E[X]).natDegree :=
+        Polynomial.natDegree_sub_le _ _
+      _ = q := by
+        rw [Polynomial.natDegree_X_pow, Polynomial.natDegree_C,
+          max_eq_left (Nat.zero_le q)]
+  have hcoeff : (X ^ q - C b : E[X]).coeff q = 1 := by
+    rw [Polynomial.coeff_sub, Polynomial.coeff_X_pow_self, Polynomial.coeff_C,
+      if_neg (Nat.ne_of_gt hqpos), sub_zero]
+  have hdegP : (X ^ q - C b : E[X]).natDegree = q :=
+    Polynomial.natDegree_eq_of_le_of_coeff_ne_zero hdegP_le (by
+      rw [hcoeff]
+      exact one_ne_zero)
+  constructor
+  · intro hnot
+    have hdiv : minpoly E a ∣ X ^ q - C b := minpoly.dvd haint hroot
+    have hle : (minpoly E a).natDegree ≤ q :=
+      (Polynomial.natDegree_le_of_dvd hdiv hP0).trans_eq hdegP
+    have hdeg_ne : (minpoly E a).natDegree ≠ q := by
+      intro hdegm
+      have hdeg_eq : (X ^ q - C b : E[X]).natDegree = (minpoly E a).natDegree :=
+        hdegP.trans hdegm.symm
+      have hEq : minpoly E a = X ^ q - C b :=
+        (minpoly.monic haint).eq_of_dvd_of_natDegree_le hPmonic hdiv hdeg_eq.le
+      exact hnot (hEq ▸ minpoly.irreducible haint)
+    have hlt : (minpoly E a).natDegree < q := lt_of_le_of_ne hle hdeg_ne
+    rwa [hfin]
+  · intro hlt hIrr
+    have hmin_eq : minpoly E a = X ^ q - C b := minpoly.eq_of_irreducible hIrr hroot hPmonic
+    have hdeg : (minpoly E a).natDegree = q := by
+      rw [hmin_eq]
+      exact hdegP
+    rw [hfin, hdeg] at hlt
+    exact (Nat.lt_irrefl q) hlt

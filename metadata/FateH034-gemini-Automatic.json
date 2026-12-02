@@ -1,0 +1,763 @@
+{
+  "case_id": "FateH034-gemini-Automatic",
+  "benchmark": "FATE-H",
+  "problem": "Problem_34",
+  "provider": "gemini",
+  "workflow": "Filled Siblings · Joint10",
+  "declaration": "LeanNavCases.FateH034.Gemini.Automatic.not_irreducible_iff_finrank_lt",
+  "module": "LeanNavCases.FateH034.Gemini.Automatic",
+  "source_file": "LeanNavCases/FateH034/Gemini/Automatic.lean",
+  "accepted_body_sha256": "8162875ed6d2c08b342eb6f8621ec1d72f10e87e4424da83b4441c23cb864c03",
+  "trace_sha256": "defd9f3d36bcb9e6a62b64327bc7968b6aaf5dfb7c0068c61d22a097ff7fbc16",
+  "attempts": [
+    {
+      "attempt": 0,
+      "accepted": false,
+      "file": "history/FateH034-gemini-Automatic/attempt-0.txt"
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "file": "LeanNavCases/FateH034/Gemini/Automatic.lean"
+    }
+  ],
+  "search_rounds": [
+    {
+      "before_attempt": 1,
+      "trace_sequence": 45,
+      "queries": [
+        {
+          "query_id": "Q1",
+          "query": "subtraction is equal to addition of the negation of the second term",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Ring.sub_eq_add_neg",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "Mathlib.Tactic.Abel.unfold_sub",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "sub_eq_add_neg",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "Mathlib.Tactic.RingNF.add_neg",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "AddGroupWithOne.sub_eq_add_neg",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "SubNegMonoid.sub_eq_add_neg",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "sub_eq_neg_add",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "sub_eq_add_zero_sub",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "Equiv.subLeft_eq_neg_trans_addLeft",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "Mathlib.Tactic.Ring.sub_pf",
+              "scored_via": "dense"
+            }
+          ]
+        },
+        {
+          "query_id": "Q2",
+          "query": "the natural degree of the polynomial X raised to the power n",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Polynomial.natDegree_X_pow",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "Polynomial.degree_X_pow",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "Polynomial.natDegree_X_pow_le",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "Polynomial.natDegree_pow",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "Polynomial.natDegree_X_pow_mul",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "Polynomial.X_pow_eq_monomial",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "Polynomial.isMonicOfDegree_X_pow",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "Polynomial.degree_X_pow_le",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "Polynomial.natDegree_X",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "Polynomial.natDegree_pow_X_add_C",
+              "scored_via": "dense"
+            }
+          ]
+        },
+        {
+          "query_id": "Q3",
+          "query": "coefficient of the constant polynomial 1 at degree 0",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Polynomial.coeff_one_zero",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "Polynomial.coeff_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "Polynomial.coeff_one",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "Polynomial.coeff_C_zero",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "MvPolynomial.coeff_C",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "MvPolynomial.coeff_zero_one",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "Polynomial.monomial_zero_one",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "Polynomial.constantCoeff_apply",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "PowerSeries.coeff_one",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "MvPolynomial.coeff_one",
+              "scored_via": "dense"
+            }
+          ]
+        },
+        {
+          "query_id": "Q4",
+          "query": "property of an irreducible element that any factorization into two elements means one factor is a unit",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Irreducible.isUnit_or_isUnit",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "irreducible_iff",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "of_irreducible_mul",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "Irreducible.mk",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "Irreducible.recOn",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "irreducible_mul_iff",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "Irreducible",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "Irreducible.rec",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "Irreducible.dvd_iff",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "Irreducible.casesOn",
+              "scored_via": "dense"
+            }
+          ]
+        },
+        {
+          "query_id": "Q5",
+          "query": "the natural degree of a polynomial that is a unit is zero",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Polynomial.natDegree_coe_units",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "Polynomial.natDegree_eq_zero_of_isUnit",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "Polynomial.degree_eq_zero_of_isUnit",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "Polynomial.degree_coe_units",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "Polynomial.isUnit_iff_degree_eq_zero",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "Polynomial.not_isUnit_of_natDegree_pos",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "Polynomial.degree_one",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "Polynomial.not_isUnit_of_degree_pos",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "Polynomial.natDegree_one",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "Polynomial.isUnit_iff",
+              "scored_via": "dense"
+            }
+          ]
+        }
+      ],
+      "search_operations": []
+    }
+  ],
+  "graph_discovered_and_used": [],
+  "compiled_proof": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "external_body_constants": [
+      "AddCommGroup.toDivisionAddCommMonoid",
+      "AddCommMonoid.toAddMonoid",
+      "AddCommMonoidWithOne.toAddMonoidWithOne",
+      "AddGroup.toSubNegMonoid",
+      "AddGroupWithOne.toAddGroup",
+      "AddGroupWithOne.toAddMonoidWithOne",
+      "AddMonoid.toAddSemigroup",
+      "AddMonoid.toAddZeroClass",
+      "AddMonoidWithOne.toAddMonoid",
+      "AddMonoidWithOne.toNatCast",
+      "AddMonoidWithOne.toOne",
+      "AddSemigroup.toAdd",
+      "AddZero.toZero",
+      "AddZeroClass.toAddZero",
+      "AlgEquiv.toLinearEquiv",
+      "AlgHom",
+      "AlgHom.algHomClass",
+      "AlgHom.funLike",
+      "AlgHom.instNonUnitalAlgHomClassOfAlgHomClass",
+      "AlgHomClass.toRingHomClass",
+      "Algebra",
+      "Algebra.id",
+      "Algebra.toModule",
+      "Algebra.toSMul",
+      "And",
+      "And.intro",
+      "And.left",
+      "And.right",
+      "BoundedOrder.toOrderTop",
+      "CharZero",
+      "CommRing.toCommSemiring",
+      "CommRing.toNonUnitalCommRing",
+      "CommRing.toRing",
+      "CommSemiring.toSemiring",
+      "CompleteLattice.toBoundedOrder",
+      "CompleteLattice.toLattice",
+      "DFunLike.coe",
+      "Decidable.byContradiction",
+      "Distrib.toAdd",
+      "Distrib.toMul",
+      "DistribLattice.toLattice",
+      "DistribMulAction.toMulAction",
+      "DistribMulActionSemiHomClass.toAddMonoidHomClass",
+      "DivisionRing.isSimpleRing",
+      "DivisionRing.toRing",
+      "DivisionSemiring.toSemiring",
+      "Dvd.dvd",
+      "Eq",
+      "Eq.mp",
+      "Eq.mpr",
+      "Eq.ndrec",
+      "Eq.refl",
+      "Eq.symm",
+      "Eq.trans",
+      "EuclideanDomain.toCommRing",
+      "Exists.casesOn",
+      "Exists.intro",
+      "Fact",
+      "Fact.out",
+      "False",
+      "False.elim",
+      "Field",
+      "Field.henselian",
+      "Field.toCommRing",
+      "Field.toDivisionRing",
+      "Field.toEuclideanDomain",
+      "Field.toSemifield",
+      "HAdd.hAdd",
+      "HMul.hMul",
+      "HPow.hPow",
+      "HSub.hSub",
+      "HenselianLocalRing.toIsLocalRing",
+      "Iff",
+      "Iff.intro",
+      "Iff.mp",
+      "Iff.mpr",
+      "Int",
+      "Int.add_one_le_iff",
+      "Int.instAdd",
+      "Int.instAddCommGroup",
+      "Int.instAddGroup",
+      "Int.instAddMonoid",
+      "Int.instCommRing",
+      "Int.instCommSemiring",
+      "Int.instIsOrderedAddMonoid",
+      "Int.instIsStrictOrderedRing",
+      "Int.instLEInt",
+      "Int.instLTInt",
+      "Int.instNormedCommRing",
+      "Int.instRing",
+      "Int.instSemiring",
+      "Int.instStarOrderedRing",
+      "Int.instStarRing",
+      "Int.negOfNat",
+      "Int.ofNat",
+      "Int.rawCast",
+      "IntermediateField",
+      "IntermediateField.adjoin",
+      "IntermediateField.adjoin.finrank",
+      "IntermediateField.algebra'",
+      "IntermediateField.instCompleteLattice",
+      "IntermediateField.instSetLike",
+      "IntermediateField.module'",
+      "IntermediateField.toField",
+      "IntermediateField.topEquiv",
+      "Irreducible",
+      "IsDomain.of_isSimpleRing",
+      "IsDomain.to_noZeroDivisors",
+      "IsIntegral",
+      "IsLocalRing.toNontrivial",
+      "IsScalarTower.left",
+      "IsUnit",
+      "LE.le",
+      "LT.lt",
+      "Lattice.toSemilatticeInf",
+      "Lattice.toSemilatticeSup",
+      "LieAlgebra.ofAssociativeAlgebra",
+      "LieAlgebra.toModule",
+      "LieRing.ofAssociativeRing",
+      "LieRing.toAddCommGroup",
+      "LinearEquiv.finrank_eq",
+      "LinearOrder.toPartialOrder",
+      "Mathlib.Meta.NormNum.IsInt.of_raw",
+      "Mathlib.Meta.NormNum.IsInt.to_isNat",
+      "Mathlib.Meta.NormNum.IsInt.to_raw_eq",
+      "Mathlib.Meta.NormNum.IsNat.of_raw",
+      "Mathlib.Meta.NormNum.IsNat.to_isInt",
+      "Mathlib.Meta.NormNum.IsNat.to_raw_eq",
+      "Mathlib.Meta.NormNum.instAddMonoidWithOne",
+      "Mathlib.Meta.NormNum.isInt_add",
+      "Mathlib.Meta.NormNum.isInt_mul",
+      "Mathlib.Meta.NormNum.isNat_ofNat",
+      "Mathlib.Tactic.Linarith.add_lt_of_neg_of_le",
+      "Mathlib.Tactic.Linarith.eq_of_not_lt_of_not_gt",
+      "Mathlib.Tactic.Linarith.lt_irrefl",
+      "Mathlib.Tactic.Linarith.lt_of_lt_of_eq",
+      "Mathlib.Tactic.Linarith.natCast_nonneg",
+      "Mathlib.Tactic.Linarith.sub_nonpos_of_le",
+      "Mathlib.Tactic.Linarith.zero_lt_one",
+      "Mathlib.Tactic.Ring.add_congr",
+      "Mathlib.Tactic.Ring.add_overlap_pf_zero",
+      "Mathlib.Tactic.Ring.add_pf_add_gt",
+      "Mathlib.Tactic.Ring.add_pf_add_lt",
+      "Mathlib.Tactic.Ring.add_pf_add_overlap_zero",
+      "Mathlib.Tactic.Ring.add_pf_add_zero",
+      "Mathlib.Tactic.Ring.add_pf_zero_add",
+      "Mathlib.Tactic.Ring.atom_pf",
+      "Mathlib.Tactic.Ring.cast_pos",
+      "Mathlib.Tactic.Ring.cast_zero",
+      "Mathlib.Tactic.Ring.instCommSemiringNat",
+      "Mathlib.Tactic.Ring.neg_add",
+      "Mathlib.Tactic.Ring.neg_congr",
+      "Mathlib.Tactic.Ring.neg_mul",
+      "Mathlib.Tactic.Ring.neg_one_mul",
+      "Mathlib.Tactic.Ring.neg_zero",
+      "Mathlib.Tactic.Ring.of_eq",
+      "Mathlib.Tactic.Ring.sub_congr",
+      "Mathlib.Tactic.Ring.sub_pf",
+      "Mathlib.Tactic.Zify.natCast_eq._simp_1",
+      "Mathlib.Tactic.Zify.natCast_le._simp_1",
+      "Mathlib.Tactic.Zify.natCast_lt._simp_1",
+      "Membership.mem",
+      "Module.finrank",
+      "Module.toDistribMulAction",
+      "Monoid.toMulOneClass",
+      "Monoid.toNatPow",
+      "MonoidHom",
+      "MonoidHom.id",
+      "MonoidHom.instFunLike",
+      "MonoidWithZero.toMonoid",
+      "MonoidWithZeroHomClass.toMonoidHomClass",
+      "MulOne.toMul",
+      "MulOne.toOne",
+      "MulOneClass.toMulOne",
+      "MulZeroClass.mul_zero",
+      "MulZeroClass.toMul",
+      "MulZeroClass.toZero",
+      "MulZeroOneClass.toMulOneClass",
+      "Nat",
+      "Nat.Prime",
+      "Nat.Prime.pos",
+      "Nat.casesAuxOn",
+      "Nat.cast",
+      "Nat.cast_add",
+      "Nat.cast_zero",
+      "Nat.decLt",
+      "Nat.instLinearOrder",
+      "Nat.instPartialOrder",
+      "Nat.rawCast",
+      "Nat.succ",
+      "Nat.succ_ne_zero",
+      "Nat.succ_pos",
+      "Ne",
+      "Neg.neg",
+      "NegZeroClass.toNeg",
+      "NegZeroClass.toZero",
+      "NonAssocRing.toNonUnitalNonAssocRing",
+      "NonAssocSemiring.toAddCommMonoidWithOne",
+      "NonAssocSemiring.toMulZeroOneClass",
+      "NonAssocSemiring.toNonUnitalNonAssocSemiring",
+      "NonUnitalAlgSemiHomClass.toDistribMulActionSemiHomClass",
+      "NonUnitalCommRing.toNonUnitalCommSemiring",
+      "NonUnitalCommRing.toNonUnitalNonAssocCommRing",
+      "NonUnitalCommSemiring.toNonUnitalSemiring",
+      "NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing",
+      "NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring",
+      "NonUnitalNonAssocSemiring.toAddCommMonoid",
+      "NonUnitalNonAssocSemiring.toDistrib",
+      "NonUnitalNonAssocSemiring.toMulZeroClass",
+      "NonUnitalNormedCommRing.toNonUnitalCommRing",
+      "NonUnitalSemiring.toSemigroupWithZero",
+      "NormedCommRing.toNonUnitalNormedCommRing",
+      "Not",
+      "Not.intro",
+      "OfNat.ofNat",
+      "One.toOfNat1",
+      "Or",
+      "Or.casesOn",
+      "Or.inl",
+      "Or.inr",
+      "OrderTop.toTop",
+      "PartialOrder.toPreorder",
+      "Polynomial",
+      "Polynomial.C",
+      "Polynomial.Monic",
+      "Polynomial.Monic.eq_1",
+      "Polynomial.Monic.leadingCoeff",
+      "Polynomial.Monic.ne_zero",
+      "Polynomial.X",
+      "Polynomial.aeval",
+      "Polynomial.aeval_C",
+      "Polynomial.aeval_X",
+      "Polynomial.algebraOfAlgebra",
+      "Polynomial.coeff",
+      "Polynomial.coeff_X_pow",
+      "Polynomial.coeff_eq_zero_of_natDegree_lt",
+      "Polynomial.coeff_one",
+      "Polynomial.coeff_one_zero",
+      "Polynomial.coeff_sub",
+      "Polynomial.commRing",
+      "Polynomial.eval₂",
+      "Polynomial.ext",
+      "Polynomial.instAdd",
+      "Polynomial.instMul",
+      "Polynomial.instNeg",
+      "Polynomial.instOne",
+      "Polynomial.instSub",
+      "Polynomial.instZero",
+      "Polynomial.leadingCoeff",
+      "Polynomial.leadingCoeff.eq_1",
+      "Polynomial.leadingCoeff_mul",
+      "Polynomial.natDegree",
+      "Polynomial.natDegree_C",
+      "Polynomial.natDegree_X_pow",
+      "Polynomial.natDegree_add_eq_left_of_natDegree_lt",
+      "Polynomial.natDegree_eq_zero_of_isUnit",
+      "Polynomial.natDegree_le_of_dvd",
+      "Polynomial.natDegree_mul",
+      "Polynomial.natDegree_neg",
+      "Polynomial.ring",
+      "Polynomial.semiring",
+      "Preorder.toLE",
+      "Preorder.toLT",
+      "Ring.toAddGroupWithOne",
+      "Ring.toNonAssocRing",
+      "Ring.toSemiring",
+      "RingHom",
+      "RingHom.instFunLike",
+      "RingHomClass.toMonoidWithZeroHomClass",
+      "Semifield.toCommSemiring",
+      "Semifield.toDivisionSemiring",
+      "Semigroup.toMul",
+      "SemigroupWithZero.toSemigroup",
+      "SemilatticeInf.toPartialOrder",
+      "SemilatticeSup.toPartialOrder",
+      "Semiring.toMonoidWithZero",
+      "Semiring.toNonAssocSemiring",
+      "Set",
+      "Set.instSingletonSet",
+      "SetLike.instMembership",
+      "Singleton.singleton",
+      "StarOrderedRing.toIsOrderedRing",
+      "SubNegMonoid.toAddMonoid",
+      "SubNegMonoid.toSub",
+      "SubNegZeroMonoid.toNegZeroClass",
+      "SubNegZeroMonoid.toSubNegMonoid",
+      "SubtractionCommMonoid.toSubtractionMonoid",
+      "SubtractionMonoid.toSubNegMonoid",
+      "SubtractionMonoid.toSubNegZeroMonoid",
+      "Subtype",
+      "Top.top",
+      "Trans.trans",
+      "Zero.toOfNat0",
+      "algebraMap",
+      "congrArg",
+      "congrFun'",
+      "id",
+      "if_neg",
+      "if_pos",
+      "instAddNat",
+      "instDecidableEqNat",
+      "instDistribLatticeOfLinearOrder",
+      "instHAdd",
+      "instHMul",
+      "instHPow",
+      "instHSub",
+      "instLENat",
+      "instLTNat",
+      "instLatticeInt",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "instTransEq",
+      "irreducible_iff",
+      "ite",
+      "le_antisymm",
+      "map_pow",
+      "map_sub",
+      "minpoly",
+      "minpoly.dvd",
+      "minpoly.irreducible",
+      "minpoly.monic",
+      "minpoly.ne_zero",
+      "mul_one",
+      "neg_eq_zero",
+      "neg_neg_of_pos",
+      "not_lt._simp_1",
+      "one_mul",
+      "outParam",
+      "rfl",
+      "semigroupDvd",
+      "sub_eq_add_neg",
+      "sub_eq_zero_of_eq",
+      "sub_self",
+      "sub_zero"
+    ],
+    "returned_and_referenced": [
+      {
+        "declaration": "Irreducible",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q4",
+            7
+          ]
+        ],
+        "exact_name_body_lines": [
+          42
+        ]
+      },
+      {
+        "declaration": "Mathlib.Tactic.Ring.sub_pf",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q1",
+            10
+          ]
+        ],
+        "exact_name_body_lines": []
+      },
+      {
+        "declaration": "Polynomial.coeff_one",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q3",
+            3
+          ]
+        ],
+        "exact_name_body_lines": [
+          74,
+          102
+        ]
+      },
+      {
+        "declaration": "Polynomial.coeff_one_zero",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q3",
+            1
+          ]
+        ],
+        "exact_name_body_lines": [
+          72,
+          100
+        ]
+      },
+      {
+        "declaration": "Polynomial.natDegree_X_pow",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q2",
+            1
+          ]
+        ],
+        "exact_name_body_lines": [
+          15,
+          16
+        ]
+      },
+      {
+        "declaration": "Polynomial.natDegree_eq_zero_of_isUnit",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q5",
+            2
+          ]
+        ],
+        "exact_name_body_lines": [
+          92
+        ]
+      },
+      {
+        "declaration": "irreducible_iff",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q4",
+            2
+          ]
+        ],
+        "exact_name_body_lines": []
+      },
+      {
+        "declaration": "sub_eq_add_neg",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q1",
+            3
+          ]
+        ],
+        "exact_name_body_lines": [
+          13
+        ]
+      }
+    ]
+  }
+}

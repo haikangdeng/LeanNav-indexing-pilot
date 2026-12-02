@@ -1,0 +1,513 @@
+{
+  "case_id": "FateH007-kimi-Automatic",
+  "benchmark": "FATE-H",
+  "problem": "Problem_7",
+  "provider": "kimi",
+  "workflow": "Filled Siblings · Joint10",
+  "declaration": "LeanNavCases.FateH007.Kimi.Automatic.le_centralizer_centralizer_of_centralizer_eq_bot",
+  "module": "LeanNavCases.FateH007.Kimi.Automatic",
+  "source_file": "LeanNavCases/FateH007/Kimi/Automatic.lean",
+  "accepted_body_sha256": "cb00438743083c4f30f6bad83aee2eb968109ba69e9a9a39d70ba7366c99465c",
+  "trace_sha256": "5006829986fbe4296f3236760f89d6d8d7c638ab115f102b9b7d6688e5377885",
+  "attempts": [
+    {
+      "attempt": 0,
+      "accepted": false,
+      "file": "history/FateH007-kimi-Automatic/attempt-0.txt"
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "file": "LeanNavCases/FateH007/Kimi/Automatic.lean"
+    }
+  ],
+  "search_rounds": [
+    {
+      "before_attempt": 1,
+      "trace_sequence": 35,
+      "queries": [
+        {
+          "query_id": "Q1",
+          "query": "Membership in a subgroup relative to a larger subgroup: for subgroups H K of a group G with K ≤ H and x : H, the equivalence x ∈ K.subgroupOf H ↔ (x : G) ∈ K.",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "AddSubgroup.mem_addSubgroupOf",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "Subgroup.mem_subgroupOf",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "Subgroup.mem_carrier",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "Subgroup.subgroupOfEquivOfLe_symm_apply_coe_coe",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "SubgroupClass.coe_subtype",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "LieSubalgebra.mem_ofLe",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "Subgroup.subgroupOfEquivOfLe.congr_simp",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "Subgroup.coe_subgroupOf",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "Subgroup.subgroupOfEquivOfLe_apply_coe",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "Subgroup.coe_subtype",
+              "scored_via": "dense"
+            }
+          ]
+        },
+        {
+          "query_id": "Q2",
+          "query": "Normal subgroup closed under conjugation: if N is a normal subgroup of a group and n ∈ N, then g * n * g⁻¹ ∈ N for any g.",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Subgroup.Normal.conj_mem",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "Subgroup.Normal.conj_mem'",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "Subgroup.Normal.conjAct",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "Subgroup.Normal.conj_smul_eq_self",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "Subgroup.Normal",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "Group.conjugates_subset_normal",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "Subgroup.Normal.mk",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "Subgroup.normal_subgroupOf_iff",
+              "scored_via": "sibling"
+            },
+            {
+              "rank": 9,
+              "declaration": "Group.conjugatesOfSet_subset",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "Subgroup.Normal.rec",
+              "scored_via": "dense"
+            }
+          ]
+        },
+        {
+          "query_id": "Q3",
+          "query": "Associativity of multiplication in a group: rewriting (a * b) * c = a * (b * c) to regroup products so a subterm like k' * c appears syntactically for a rewrite step.",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "mul_assoc",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "Semigroup.mul_assoc",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "mul_left_comm",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "Mathlib.MoveAdd.tacticMove_mul_",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "Mathlib.Tactic.RingNF.mul_assoc_rev",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "Lean.Expr.termProd_assoc%",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "Magma.AssocQuotient.quot_mk_assoc_left",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "FirstOrder.Field.FieldAxiom.mulAssoc",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "MulEquiv.prodProdProdComm_apply",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "NonUnitalRing.mul_assoc",
+              "scored_via": "dense"
+            }
+          ]
+        },
+        {
+          "query_id": "Q4",
+          "query": "Membership criterion for the centralizer of a set in a group: x ∈ Subgroup.centralizer S iff ∀ g ∈ S, g * x = x * g (or x * g = g * x).",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Subgroup.mem_centralizer_iff",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "Set.mem_centralizer_iff",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "Submonoid.mem_centralizer_iff",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "Subgroup.mem_centralizer_singleton_iff",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "Subgroup.mem_centralizer_iff_commutator_eq_one",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "Subsemigroup.mem_centralizer_iff",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "Subgroup.mem_center_iff",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "Submonoid.mem_center_iff",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "AddSubgroup.mem_centralizer_iff_commutator_eq_zero",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "AddSubgroup.mem_centralizer_iff",
+              "scored_via": "dense"
+            }
+          ]
+        },
+        {
+          "query_id": "Q5",
+          "query": "Coercion of subgroup elements respects multiplication and inverses: for H : Subgroup G and a b : H, ((a * b : H) : G) = (a : G) * (b : G) and ((a⁻¹ : H) : G) = (a : G)⁻¹.",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Subgroup.coe_mul",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 2,
+              "declaration": "Subgroup.coe_inv",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 3,
+              "declaration": "InvMemClass.coe_inv",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 4,
+              "declaration": "SubgroupClass.coe_subtype",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 5,
+              "declaration": "Subgroup.coe_subtype",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 6,
+              "declaration": "Subgroup.subgroupOfEquivOfLe_symm_apply_coe_coe",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 7,
+              "declaration": "Subgroup.subtype_apply",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 8,
+              "declaration": "Subgroup.val_list_prod",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 9,
+              "declaration": "Subgroup.coe_mk",
+              "scored_via": "dense"
+            },
+            {
+              "rank": 10,
+              "declaration": "Subgroup.coe_inclusion",
+              "scored_via": "dense"
+            }
+          ]
+        }
+      ],
+      "search_operations": []
+    }
+  ],
+  "graph_discovered_and_used": [
+    {
+      "declaration": "Subgroup.normal_subgroupOf_iff",
+      "first_return_repair": 1,
+      "route": "sibling",
+      "historical_proof_step_ids": [],
+      "exact_name_body_lines": [
+        21
+      ]
+    }
+  ],
+  "compiled_proof": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "external_body_constants": [
+      "AddGroup.toSubNegMonoid",
+      "AddMonoid.toAddZeroClass",
+      "AddZero.toZero",
+      "AddZeroClass.toAddZero",
+      "Bot.bot",
+      "ChainCompletePartialOrder.instOfCompleteLattice",
+      "ChainCompletePartialOrder.toPartialOrder",
+      "DivInvMonoid",
+      "DivInvMonoid.toInv",
+      "DivInvMonoid.toMonoid",
+      "DivInvMonoid.toZPow",
+      "DivInvOneMonoid.toInvOneClass",
+      "DivisionMonoid.toDivInvOneMonoid",
+      "DivisionMonoid.toInvolutiveInv",
+      "Eq",
+      "Eq.mp",
+      "Eq.mpr",
+      "Eq.refl",
+      "Eq.symm",
+      "Eq.trans",
+      "Group",
+      "Group.toDivInvMonoid",
+      "Group.toDivisionMonoid",
+      "HAdd.hAdd",
+      "HMul.hMul",
+      "HPow.hPow",
+      "Iff.mp",
+      "Int",
+      "Int.instAdd",
+      "Int.instAddGroup",
+      "Int.instNegInt",
+      "Inv.inv",
+      "InvOneClass.toInv",
+      "InvOneClass.toOne",
+      "LE.le",
+      "Mathlib.Tactic.Group.zpow_trick_one",
+      "Mathlib.Tactic.Group.zpow_trick_one'",
+      "Membership.mem",
+      "Monoid.toMulOneClass",
+      "Monoid.toSemigroup",
+      "MulOne.toMul",
+      "MulOne.toOne",
+      "MulOneClass.toMulOne",
+      "Neg.neg",
+      "OfNat.ofNat",
+      "One.toOfNat1",
+      "PartialOrder.toPreorder",
+      "Preorder.toLE",
+      "Semigroup",
+      "Semigroup.toMul",
+      "Set",
+      "Set.instMembership",
+      "SetLike.coe",
+      "SetLike.instMembership",
+      "SubNegMonoid.toAddMonoid",
+      "Subgroup",
+      "Subgroup.Normal",
+      "Subgroup.Normal.conj_mem",
+      "Subgroup.centralizer",
+      "Subgroup.instBot",
+      "Subgroup.instCompleteLattice",
+      "Subgroup.instSetLike",
+      "Subgroup.inv_mem",
+      "Subgroup.mem_bot._simp_1",
+      "Subgroup.mem_centralizer_iff",
+      "Subgroup.mem_subgroupOf",
+      "Subgroup.mul_mem",
+      "Subgroup.normal_subgroupOf_iff",
+      "Subgroup.one",
+      "Subgroup.subgroupOf",
+      "Subgroup.toGroup",
+      "Subtype",
+      "Subtype.ext",
+      "Subtype.mk",
+      "Subtype.val",
+      "Trans.trans",
+      "True",
+      "Zero.toOfNat0",
+      "add_neg_cancel",
+      "congr",
+      "congrArg",
+      "congrFun'",
+      "eq_self",
+      "id",
+      "inferInstance",
+      "instHAdd",
+      "instHMul",
+      "instHPow",
+      "instOfNat",
+      "instTransEq",
+      "inv_inv",
+      "mul_assoc",
+      "mul_one",
+      "neg_add_cancel",
+      "of_eq_true",
+      "one_mul",
+      "propext",
+      "zpow_neg_one",
+      "zpow_one_add",
+      "zpow_zero"
+    ],
+    "returned_and_referenced": [
+      {
+        "declaration": "Subgroup.Normal",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q2",
+            5
+          ]
+        ],
+        "exact_name_body_lines": []
+      },
+      {
+        "declaration": "Subgroup.Normal.conj_mem",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q2",
+            1
+          ]
+        ],
+        "exact_name_body_lines": [
+          48
+        ]
+      },
+      {
+        "declaration": "Subgroup.mem_centralizer_iff",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q4",
+            1
+          ]
+        ],
+        "exact_name_body_lines": [
+          10,
+          14,
+          54
+        ]
+      },
+      {
+        "declaration": "Subgroup.mem_subgroupOf",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q1",
+            2
+          ]
+        ],
+        "exact_name_body_lines": []
+      },
+      {
+        "declaration": "Subgroup.normal_subgroupOf_iff",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q2",
+            8
+          ]
+        ],
+        "exact_name_body_lines": [
+          21
+        ]
+      },
+      {
+        "declaration": "mul_assoc",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q3",
+            1
+          ]
+        ],
+        "exact_name_body_lines": [
+          35,
+          37,
+          51
+        ]
+      }
+    ]
+  }
+}

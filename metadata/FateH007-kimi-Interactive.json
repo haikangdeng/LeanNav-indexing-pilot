@@ -1,0 +1,515 @@
+{
+  "case_id": "FateH007-kimi-Interactive",
+  "benchmark": "FATE-H",
+  "problem": "Problem_7",
+  "provider": "kimi",
+  "workflow": "LeanNav Interactive · trained",
+  "declaration": "LeanNavCases.FateH007.Kimi.Interactive.le_centralizer_centralizer_of_centralizer_eq_bot",
+  "module": "LeanNavCases.FateH007.Kimi.Interactive",
+  "source_file": "LeanNavCases/FateH007/Kimi/Interactive.lean",
+  "accepted_body_sha256": "04e28e6477183223743c82af5e20629f4470d85204a7dc3444d7280a508dab31",
+  "trace_sha256": "5bb9cf1a79c4a725b577449ce226fea4c7b56bbae3ef77cf5371db7df869ba4b",
+  "attempts": [
+    {
+      "attempt": 0,
+      "accepted": false,
+      "file": "history/FateH007-kimi-Interactive/attempt-0.txt"
+    },
+    {
+      "attempt": 1,
+      "accepted": true,
+      "file": "LeanNavCases/FateH007/Kimi/Interactive.lean"
+    }
+  ],
+  "search_rounds": [
+    {
+      "before_attempt": 1,
+      "trace_sequence": 35,
+      "queries": [
+        {
+          "query_id": "Q1",
+          "query": "normal subgroup conjugation closure: if N is a normal subgroup of G and n ∈ N then g * n * g⁻¹ ∈ N for every g ∈ G (Subgroup.Normal.conj_mem)",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Subgroup.Normal.conj_mem"
+            },
+            {
+              "rank": 2,
+              "declaration": "Subgroup.Normal.conj_mem'"
+            },
+            {
+              "rank": 3,
+              "declaration": "Subgroup.Normal.conjAct"
+            },
+            {
+              "rank": 4,
+              "declaration": "Group.conjugates_subset_normal"
+            },
+            {
+              "rank": 5,
+              "declaration": "Subgroup.Normal.conj_smul_eq_self"
+            },
+            {
+              "rank": 6,
+              "declaration": "MulAut.conjNormal_apply"
+            },
+            {
+              "rank": 7,
+              "declaration": "Subgroup.Normal.rec"
+            },
+            {
+              "rank": 8,
+              "declaration": "Group.conjugatesOfSet_subset"
+            },
+            {
+              "rank": 9,
+              "declaration": "Subgroup.Normal"
+            },
+            {
+              "rank": 10,
+              "declaration": "Subgroup.conjAct_pointwise_smul_eq_self"
+            }
+          ]
+        },
+        {
+          "query_id": "Q2",
+          "query": "lemma Normal.mem_comm for normal subgroups: if a * b ∈ N then b * a ∈ N, taking the normality hypothesis explicitly rather than as an instance",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Subgroup.normal_subgroupOf_iff"
+            },
+            {
+              "rank": 2,
+              "declaration": "Subgroup.SubgroupNormal.mem_comm"
+            },
+            {
+              "rank": 3,
+              "declaration": "Subgroup.Normal.mem_comm"
+            },
+            {
+              "rank": 4,
+              "declaration": "Subgroup.Normal.mem_comm_iff"
+            },
+            {
+              "rank": 5,
+              "declaration": "Subgroup.Normal.conj_mem"
+            },
+            {
+              "rank": 6,
+              "declaration": "Subgroup.Normal.conj_mem'"
+            },
+            {
+              "rank": 7,
+              "declaration": "Subgroup.Normal.conjAct"
+            },
+            {
+              "rank": 8,
+              "declaration": "Subgroup.Normal.conj_smul_eq_self"
+            },
+            {
+              "rank": 9,
+              "declaration": "Subgroup.Normal.mk"
+            },
+            {
+              "rank": 10,
+              "declaration": "Subgroup.Normal"
+            }
+          ]
+        },
+        {
+          "query_id": "Q3",
+          "query": "characterization of membership in Subgroup.centralizer of a set: x ∈ centralizer S iff ∀ y ∈ S, y * x = x * y (Subgroup.mem_centralizer_iff)",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Subgroup.mem_centralizer_iff"
+            },
+            {
+              "rank": 2,
+              "declaration": "Set.mem_centralizer_iff"
+            },
+            {
+              "rank": 3,
+              "declaration": "Submonoid.mem_centralizer_iff"
+            },
+            {
+              "rank": 4,
+              "declaration": "Subsemigroup.mem_centralizer_iff"
+            },
+            {
+              "rank": 5,
+              "declaration": "Subgroup.mem_centralizer_iff_commutator_eq_one"
+            },
+            {
+              "rank": 6,
+              "declaration": "Subgroup.centralizer"
+            },
+            {
+              "rank": 7,
+              "declaration": "Subgroup.mem_center_iff"
+            },
+            {
+              "rank": 8,
+              "declaration": "Subgroup.mem_centralizer_singleton_iff"
+            },
+            {
+              "rank": 9,
+              "declaration": "Submonoid.mem_center_iff"
+            },
+            {
+              "rank": 10,
+              "declaration": "AddSubgroup.mem_centralizer_iff_commutator_eq_zero"
+            }
+          ]
+        },
+        {
+          "query_id": "Q4",
+          "query": "coercion and membership lemmas for K.subgroupOf H: an element of H is in K.subgroupOf H iff its coercion to G is in K (Subgroup.mem_subgroupOf, coe_subgroupOf)",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Subgroup.mem_subgroupOf"
+            },
+            {
+              "rank": 2,
+              "declaration": "Subgroup.coe_subgroupOf"
+            },
+            {
+              "rank": 3,
+              "declaration": "Subgroup.coe_mk"
+            },
+            {
+              "rank": 4,
+              "declaration": "AddSubgroup.mem_addSubgroupOf"
+            },
+            {
+              "rank": 5,
+              "declaration": "Subgroup.coe_subtype"
+            },
+            {
+              "rank": 6,
+              "declaration": "SubgroupClass.coe_subtype"
+            },
+            {
+              "rank": 7,
+              "declaration": "Subgroup.subgroupOfEquivOfLe_symm_apply_coe_coe"
+            },
+            {
+              "rank": 8,
+              "declaration": "Subgroup.mem_carrier"
+            },
+            {
+              "rank": 9,
+              "declaration": "OpenAddSubgroup.mem_toAddSubgroup"
+            },
+            {
+              "rank": 10,
+              "declaration": "Subgroup.subgroupOfEquivOfLe_apply_coe"
+            }
+          ]
+        },
+        {
+          "query_id": "Q5",
+          "query": "membership in the bottom subgroup: x ∈ (⊥ : Subgroup G) iff x = 1 (Subgroup.mem_bot), including for elements of a subgroup H via Subtype coercion",
+          "returned": [
+            {
+              "rank": 1,
+              "declaration": "Subgroup.mem_bot"
+            },
+            {
+              "rank": 2,
+              "declaration": "Subgroup.mk_eq_one"
+            },
+            {
+              "rank": 3,
+              "declaration": "Submonoid.mem_bot"
+            },
+            {
+              "rank": 4,
+              "declaration": "Subgroup.instBot"
+            },
+            {
+              "rank": 5,
+              "declaration": "Subgroup.instUniqueSubtypeMemBot"
+            },
+            {
+              "rank": 6,
+              "declaration": "Subgroup.coe_bot"
+            },
+            {
+              "rank": 7,
+              "declaration": "coe_set_eq_one"
+            },
+            {
+              "rank": 8,
+              "declaration": "AddSubgroup.mem_bot"
+            },
+            {
+              "rank": 9,
+              "declaration": "Submodule.mem_bot"
+            },
+            {
+              "rank": 10,
+              "declaration": "Submonoid.coe_bot"
+            }
+          ]
+        }
+      ],
+      "search_operations": [
+        {
+          "sequence": 27,
+          "decision": 1,
+          "operation": "search",
+          "arguments": {
+            "query_id": "Q2",
+            "limit": 10
+          }
+        },
+        {
+          "sequence": 28,
+          "decision": 1,
+          "operation": "inspect",
+          "arguments": {
+            "query_id": "Q2",
+            "names": [
+              "Subgroup.SubgroupNormal.mem_comm",
+              "Subgroup.normal_subgroupOf_iff"
+            ]
+          }
+        },
+        {
+          "sequence": 34,
+          "decision": 2,
+          "operation": "finish",
+          "arguments": {}
+        }
+      ]
+    }
+  ],
+  "graph_discovered_and_used": [],
+  "compiled_proof": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "external_body_constants": [
+      "AddGroup.toSubNegMonoid",
+      "AddMonoid.toAddZeroClass",
+      "AddZero.toZero",
+      "AddZeroClass.toAddZero",
+      "Bot.bot",
+      "ChainCompletePartialOrder.instOfCompleteLattice",
+      "ChainCompletePartialOrder.toPartialOrder",
+      "DivInvMonoid",
+      "DivInvMonoid.toInv",
+      "DivInvMonoid.toMonoid",
+      "DivInvMonoid.toZPow",
+      "DivInvOneMonoid.toInvOneClass",
+      "DivisionMonoid.toDivInvOneMonoid",
+      "Eq",
+      "Eq.mp",
+      "Eq.mpr",
+      "Eq.refl",
+      "Eq.symm",
+      "Eq.trans",
+      "Group",
+      "Group.toDivInvMonoid",
+      "Group.toDivisionMonoid",
+      "HAdd.hAdd",
+      "HMul.hMul",
+      "HPow.hPow",
+      "Iff.mp",
+      "Int",
+      "Int.instAdd",
+      "Int.instAddGroup",
+      "Int.instNegInt",
+      "Inv.inv",
+      "InvOneClass.toInv",
+      "InvOneClass.toOne",
+      "LE.le",
+      "Mathlib.Tactic.Group.zpow_trick_one",
+      "Mathlib.Tactic.Group.zpow_trick_one'",
+      "Membership.mem",
+      "Monoid.toMulOneClass",
+      "Monoid.toSemigroup",
+      "MulOne.toMul",
+      "MulOne.toOne",
+      "MulOneClass.toMulOne",
+      "Neg.neg",
+      "OfNat.ofNat",
+      "One.toOfNat1",
+      "PartialOrder.toPreorder",
+      "Preorder.toLE",
+      "Semigroup",
+      "Semigroup.toMul",
+      "Set",
+      "Set.instMembership",
+      "SetLike.coe",
+      "SetLike.instMembership",
+      "SubNegMonoid.toAddMonoid",
+      "Subgroup",
+      "Subgroup.Normal",
+      "Subgroup.Normal.conj_mem",
+      "Subgroup.Normal.conj_mem'",
+      "Subgroup.centralizer",
+      "Subgroup.instBot",
+      "Subgroup.instCompleteLattice",
+      "Subgroup.instSetLike",
+      "Subgroup.inv_mem",
+      "Subgroup.mem_bot",
+      "Subgroup.mem_centralizer_iff",
+      "Subgroup.mem_subgroupOf",
+      "Subgroup.mul_mem",
+      "Subgroup.subgroupOf",
+      "Subgroup.toGroup",
+      "Subtype",
+      "Subtype.casesOn",
+      "Subtype.ext",
+      "Subtype.mk",
+      "Subtype.val",
+      "Trans.trans",
+      "True",
+      "Zero.toOfNat0",
+      "add_neg_cancel",
+      "congr",
+      "congrArg",
+      "congrFun'",
+      "eq_self",
+      "id",
+      "inferInstance",
+      "instHAdd",
+      "instHMul",
+      "instHPow",
+      "instOfNat",
+      "instTransEq",
+      "mul_assoc",
+      "mul_one",
+      "neg_add_cancel",
+      "of_eq_true",
+      "one_mul",
+      "propext",
+      "zpow_add_one",
+      "zpow_neg_one",
+      "zpow_one_add",
+      "zpow_zero"
+    ],
+    "returned_and_referenced": [
+      {
+        "declaration": "Subgroup.Normal",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q1",
+            9
+          ],
+          [
+            1,
+            "Q2",
+            10
+          ]
+        ],
+        "exact_name_body_lines": []
+      },
+      {
+        "declaration": "Subgroup.Normal.conj_mem",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q1",
+            1
+          ],
+          [
+            1,
+            "Q2",
+            5
+          ]
+        ],
+        "exact_name_body_lines": [
+          24
+        ]
+      },
+      {
+        "declaration": "Subgroup.Normal.conj_mem'",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q1",
+            2
+          ],
+          [
+            1,
+            "Q2",
+            6
+          ]
+        ],
+        "exact_name_body_lines": [
+          15
+        ]
+      },
+      {
+        "declaration": "Subgroup.centralizer",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q3",
+            6
+          ]
+        ],
+        "exact_name_body_lines": [
+          12,
+          18
+        ]
+      },
+      {
+        "declaration": "Subgroup.instBot",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q5",
+            4
+          ]
+        ],
+        "exact_name_body_lines": []
+      },
+      {
+        "declaration": "Subgroup.mem_bot",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q5",
+            1
+          ]
+        ],
+        "exact_name_body_lines": []
+      },
+      {
+        "declaration": "Subgroup.mem_centralizer_iff",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q3",
+            1
+          ]
+        ],
+        "exact_name_body_lines": [
+          10,
+          19
+        ]
+      },
+      {
+        "declaration": "Subgroup.mem_subgroupOf",
+        "occurrences_repair_query_rank": [
+          [
+            1,
+            "Q4",
+            1
+          ]
+        ],
+        "exact_name_body_lines": []
+      }
+    ]
+  }
+}

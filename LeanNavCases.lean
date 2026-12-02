@@ -1,0 +1,12 @@
+import LeanNavCases.FateH007.Gemini.Automatic
+import LeanNavCases.FateH007.Gemini.CompilerOnly
+import LeanNavCases.FateH007.Gemini.Interactive
+import LeanNavCases.FateH007.Kimi.Automatic
+import LeanNavCases.FateH007.Kimi.CompilerOnly
+import LeanNavCases.FateH007.Kimi.Interactive
+import LeanNavCases.FateH034.Gemini.Automatic
+import LeanNavCases.FateH034.Gemini.CompilerOnly
+import LeanNavCases.FateH034.Gemini.Interactive
+import LeanNavCases.FateH034.Kimi.Automatic
+import LeanNavCases.FateH034.Kimi.CompilerOnly
+import LeanNavCases.FateH034.Kimi.Interactive
